@@ -1,0 +1,3 @@
+A circle is inscribed in a square such that the circumferener of the circle touches the
+midpoint of each side of the square. The length of the diagonal of the square is 176
+units. What is the area. in square units. of the circle?

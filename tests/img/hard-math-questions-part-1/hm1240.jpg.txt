@@ -1,0 +1,2 @@
+The exponential function f is defined by f(x) = ab", where a and b are positive constants.
+If f(s) = t and f(s + 1) = t - 0.87t, where s and t are constants, what is the value of b?

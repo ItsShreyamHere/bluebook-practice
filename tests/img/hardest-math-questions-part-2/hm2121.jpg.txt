@@ -1,0 +1,4 @@
+A rectangular region of land is divided into 88 square lots of equal area
+A, in square units. The length of the region is 5.5 times the width of the
+region. If the length of the region is x V A units, what is the value of x?
+Enter vour answer te.. 5.566. -3.666. 2. 3. -213)

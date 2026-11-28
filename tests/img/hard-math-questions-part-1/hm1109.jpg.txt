@@ -1,0 +1,5 @@
+The functions f and g are defined by the given equations, where x ≥ 0. Which
+of the following equations displays, as a constant or coefficient, the maximum
+value of the function it defines, where x ≥ 0?
+1. f(x) = 16(1.24)* + 43
+II. g(x) = 8(0.72)*

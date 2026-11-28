@@ -1,0 +1,34 @@
+Student-Produced Response Directions
+• If you find more than one correct answer, enter only one answer:
+• You can enter up to 5 characters for a positive answer and up to 6 characters (including
+the negative sign) for a negative answer:
+• If your answer is a fraction that doesn't fit in the provided space. enter the decimal
+equivalent.
+• If your answer is a decimal that doesn't fit in the provided space, enter it by truncating
+or rounding at the fourth digit.
+• If your answer is a mixed number (such as 3½), enter it as an improper fraction (7/2) or
+its decimal equivalent (3.5).
+• Don't enter symbols such as a percent sign, comma, or dollar sign.
+Examples
+Answer Acceptable ways to enter answer
+Unacceptable: will NOT receive credit
+5
+A Mark for Review
+-x2 + bx - 169 = 0
+In the given equation, b is an integer. The equation has no real solutions.
+What is the least possible value of b?
+3.5
+2/3
+3.5
+3.50
+712
+2/3
+6666
+6667
+0.666
+31/2
+3 1/2
+0.66
+.66
+0.67
+.67

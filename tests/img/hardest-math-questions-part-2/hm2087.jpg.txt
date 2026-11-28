@@ -1,0 +1,11 @@
+10
+Mark for Review
+65
+5(kx - n) = -
+i -
+14
+85
+18
+In the given equation, k and n are constants and n > 1. The equation
+has no solution. What is the value of k?
+Enter your anster te.g. 5.366. -3.560. 2.3. -2131

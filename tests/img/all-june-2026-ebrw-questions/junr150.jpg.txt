@@ -1,0 +1,70 @@
+[Meo | Estimated Electricity Requirements for Green Hydrogen Production in 2020 and
+2050 [ Meo]
+Country
+Estimated
+electricity for
+green
+hydrogen
+production
+(kilowatts per
+capita), 2020
+Meo
+Percentage
+of
+direct-use
+electricity
+capacity,
+2020
+Estimated
+electricity for
+green
+hydrogen
+production
+(kilowatts per
+capita), 2050
+Percentage
+of
+direct-use
+electricity
+capacity,
+2050
+Meo
+Indonesia
+0.1
+Meo
+51
+0.1
+Meo
+63
+Netherlands
+0.6
+79
+0.8
+79
+Meo
+South
+Africa
+0.0
+Meo
+9
+0.3
+Meo
+30
+Taiwan
+0.0
+1
+0.5
+Meo
+17
+Meo
+In 2020, most hydrogen was produced through steam methane reforming, which emits carbon
+gases. [ Meo ] Using electricity from renewable sources to produce green hydrogen sourced
+from water would enable countries to reduce industrial carbon emissions, but doing so
+depends on countries' capacity for direct-use electricity (electricity produced and used at the
+same facility). Researchers estimated the amount of electricity needed in 2020 if green
+hydrogen had been adopted and the amount needed to meet projected green hydrogen
+demand in 2050. Comparison between these estimates and estimates of capacity suggests that
+in most countries, projected green hydrogen production would require a larger share of
+electricity produced on-site. [ Meo ] One exception is
+@DSATuz
+SOLVE ADAPTIVE TESTS

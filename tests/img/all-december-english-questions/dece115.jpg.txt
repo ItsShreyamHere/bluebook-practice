@@ -1,0 +1,14 @@
+Number of City Residents Who Often Biked
+to Work in 2016
+City
+Number of residents
+Boston, Massachusetts
+8,873
+Houston, Texas
+4,967
+Portland, Oregon
+21,982
+Boulder, Colorado
+5,314
+In the table, the city with the lowest number of residents who
+often biked to work in 2016 is

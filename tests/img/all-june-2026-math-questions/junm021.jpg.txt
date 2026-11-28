@@ -1,0 +1,8 @@
+[Meo I In triangle XY Z, two of the angles have the same measure. If the measure of
+angle X is 158 degrees and the measure of angle Y is 11 degrees, what is the measure
+of angle Z?
+180 degrees
+B
+158 degrees
+22 degrees
+11 degrees

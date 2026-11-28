@@ -1,0 +1,5 @@
+[ Meo ]
+(2x" - 8) - (-5x3 + 7)
+The given expression is equivalent to bx3 - 15, where b is a constant. What is the value
+of b?
+7

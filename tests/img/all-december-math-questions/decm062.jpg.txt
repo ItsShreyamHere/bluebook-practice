@@ -1,0 +1,7 @@
+- 34
+- 17
++ 23
+0
+1: + 46
+For a linear relationship between x and y, the table gives three values of a and their corresponding values of y, where t is a
+constant. Which equation represents this relationship?

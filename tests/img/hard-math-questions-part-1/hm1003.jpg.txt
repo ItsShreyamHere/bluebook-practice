@@ -1,0 +1,11 @@
+The arount or money owed on a certain type 8Moan has two components. the
+principal balance of the loan and the amount of interest accrued on the loan.
+For a loan of this type, each payment was 298.00 and there were 60 payments
+total. Part of each payment was applied to the principal balance of the loan, and
+the rest was applied to the amount of interest accrued on the loan. The amount
+of the lst payment that was applied to the principal balance was 220.93. For
+each additional payment, the amount that was applied to the principal balance
+was approximately 0.5% greater than the amount that was applied to the
+principal balance for the previous payment. Which function best approximates
+the amount of the xth payment, in dollars, that was applied to the amount of
+interest accrued, where x ≤ 60?

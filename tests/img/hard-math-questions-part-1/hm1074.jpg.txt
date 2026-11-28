@@ -1,0 +1,3 @@
+A rectangular banner has an area of 2,500 square inches. A copy of the banner is made in
+which the length and width of the original banner are each increased by 40%. What is the
+area of the copy, in square inches?

@@ -1,0 +1,18 @@
+337
+'O
+20
+30
+40
+50
+The scatte plot has ô data points.
+The data points are in an exponential pattern trending up from left te right.
+The data points have the following approximate coord nates:
+(0 comma 43.53;
+(10 comma 64.53)
+(20 comma 84.47)
+(30 comma 149.47)
+(40 comma 187.53)
+(50 comma 290.53)
+Which of the following equations is the most appropriate exponential model for the data shown in the scatterclot?
+13(1.041 -
+43(1.04)*

@@ -1,0 +1,4 @@
+[ Meo ]
+(7x3 - 3) - (-6x3 + 5)
+The given expression is equivalent to bx? - 8, where b is a constant. What is the value
+of b?

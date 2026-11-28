@@ -1,0 +1,4 @@
+The function f is defined by f(x) = —222. The function g is a decreasing linear
+function. In the xy-plane, the graphs of y = f(x) and y = g(x) intersect at two
+points, (h, j) and (k, m), where j > m. When g(x) < f(x), which of the
+following must also be true?

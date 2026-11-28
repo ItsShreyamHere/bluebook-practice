@@ -1,0 +1,5 @@
+For the function f, for each increase in the value of x by c, where c is a
+positive constant, the value of f(x) increases by a factor of 27. Which of the
+following equivalent forms of the function f displays
+1
+as a coefficient of x?

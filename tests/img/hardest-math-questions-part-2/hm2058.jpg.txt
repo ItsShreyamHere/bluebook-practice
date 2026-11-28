@@ -1,0 +1,4 @@
+For two acute angles X and Y, the measure of angle Y is 47° and
+sin X
+cos y = 1.
+What is the measure, in degrees, of angle X?

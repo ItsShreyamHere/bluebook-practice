@@ -1,0 +1,3 @@
+Note: Figure not drawn to scale.
+The figure shown is a right rectangular pyramid, where / - 16 units, w - 8 units, and
+h = 18 units. What is the surface area, in square units, of the pyramid?

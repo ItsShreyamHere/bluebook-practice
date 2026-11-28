@@ -1,0 +1,30 @@
+[Meo | Fungal Concentrations in One Dust Sample, by Experimental Treatment I
+Meo ]
+Treatment
+Meo
+control
+85% RH
+Meo
+100% RH
+Meo
+Sample ID
+Meo
+7
+Meo
+7
+Fungal concentration (spores/mg dust)
+7
+7,020,000
+3,820,000,000
+32,600,000,000
+Meo
+The International Space Station (ISS) is meant to maintain 25%-75% relative humidity
+(RH) on board. [Meo | However, routine crew activities such as daily exercise can create
+localized areas of elevated RH. [ Meo ] These increases create conditions under which
+microbial growth can be a concern. [ Meo ] Researchers collected dust samples from four
+Iss vacuum bags, creating three samples from each bag for twelve samples in total. [ Meo
+] Observed fungal concentrations (spore count per mg of dust) at each sample's original
+condition—[ Meo I presumed to reflect the desired RH range-were used as controls for
+comparison with counts after exposure to 85% and 100% RH.[ Meo ]
+@DSATuz
+SOLVE ADAPTIVE TEST

@@ -1,0 +1,2 @@
+In right triangle R.ST. the sum of the measures of angle R and angle S' is 90 degrees. The
+value of sin(R) is 36 17. What is the value of cos(S)?

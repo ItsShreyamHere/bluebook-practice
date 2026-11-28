@@ -1,0 +1,4 @@
+- 7y = 34
+One of the equations in a system of to linear equations is given. where r is a nonzero
+constant. The system has no solution. If the other equation in the system is graphed in the xy-
+plane. what is the slope of the graph?

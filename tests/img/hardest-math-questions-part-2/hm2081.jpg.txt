@@ -1,0 +1,7 @@
+14
+Mark for Review
+The function f is defined by f(x) = 2 tax + where a, b, and c are
+constants. The graph of the function f in the xy-plane, where y = f(x),
+does not intersect the line x = 4. If f (5) = f(6) = 0, what is the value
+of a + b + c?
+Enter your answer tea. 3.506. -3.566. 2.3. -213!

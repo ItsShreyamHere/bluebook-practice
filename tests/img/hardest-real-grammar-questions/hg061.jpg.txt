@@ -1,0 +1,6 @@
+When attempting to determine a fault's seismic history, geophysicists like Dr. L'stella Atekwana at the
+University of Delaware rely in part on data about the fault's physical dimensions and geological
+the Imperial fault in Imperial County, California, the US Geological Survey compiles such data in
+several ways: by exchanging information with state geological surveys, by linking maps of the fault
+with sources that offer detailed descriptions of it. and by maintaining a database of quantitative data
+such as the fault's length (46 km).

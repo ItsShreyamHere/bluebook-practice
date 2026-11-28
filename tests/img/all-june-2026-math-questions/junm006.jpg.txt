@@ -1,0 +1,10 @@
+[ Meo ] Marko purchased a camera in August 2017 when the camera had a value of
+1, 000 dollars. Each month for the next 50 months, the value of the camera decreased
+by 3% of the previous month's value. Which equation represents this situation, where v
+is the value of the camera, in dollars, m is the number of months since Marko
+purchased the camera, and m ≤ 50?
+A 0 = 2, 017(0.97)™
+в v = 2, 017(3)"
+v = 1, 000(0.97)'
+D
+v = 1, 000(3)™

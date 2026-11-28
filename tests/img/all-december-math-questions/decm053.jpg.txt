@@ -1,0 +1,2 @@
+The predicted population of a city x years after 1982, where x ≤ 10, can be modeled by the function f(x) = 47,000 (1.04)*.
+Which of the following is the best interpretation of the statement "f(6) is approximately equal to 59.470" in this context?

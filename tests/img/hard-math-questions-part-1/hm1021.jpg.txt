@@ -1,0 +1,3 @@
+The cost of renting a piece of equipment is $6-an for the first dav and $32n for each
+additional day. where n is a positive integer. Which of the following functions gives the cost
+C(r). in dollars, of renting this equipment for e days. where r is a positive integer?

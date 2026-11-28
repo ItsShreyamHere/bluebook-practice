@@ -1,0 +1,5 @@
+[ Meo ]
+6(x - 3) = 13 + 4(x - 3)
+If x is the solution to the given equation, what is the value of x - 3?
+13/2
+6.5

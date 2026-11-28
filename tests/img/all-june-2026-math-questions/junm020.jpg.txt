@@ -1,0 +1,2 @@
+[ Meo ] The function f is defined by f(x) = 65x - 40. What is the value of f(x) when
+x = 8?

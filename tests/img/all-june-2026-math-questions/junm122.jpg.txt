@@ -1,0 +1,5 @@
+[Meo ] What is an x-coordinate of an x-intercept of the graph of y = 3(x - 13)(x +
+5)(x + 4) in the xy-plane?
+13
+-5
+-4

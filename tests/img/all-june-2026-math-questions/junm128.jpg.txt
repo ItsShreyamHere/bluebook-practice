@@ -1,0 +1,6 @@
+[ Meo ] An exponential function h estimates the number of people in attendance at a
+festival x minutes after the start of the festival. The function estimates that there were
+47 people in attendance at the start of the festival. The function also estimates that
+every 25 minutes for the first 150 minutes of the festival, the number of people in
+attendance increased by 133% of the number of people in attendance 25 minutes
+earlier. Which function defines h, where x ≤ 150?

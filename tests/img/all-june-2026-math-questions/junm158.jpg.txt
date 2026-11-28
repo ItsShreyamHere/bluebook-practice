@@ -1,0 +1,8 @@
+[ Meo ] For two acute angles X and Y, the measure of angle Y is 28 degrees and
+cos X = 1. What is the measure, in degrees, of angle X?
+A
+28
+B 45
+62
+D
+73

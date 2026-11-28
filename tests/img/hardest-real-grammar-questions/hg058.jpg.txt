@@ -1,0 +1,4 @@
+The relationship between genomes and epigenomes reveals how cells with identical DNA develop
+different
+whereas the genome in each cell contains a complete DNA sequence, the epigenome
+consists of chemical compounds that determine which traits in the sequence will be expressed.

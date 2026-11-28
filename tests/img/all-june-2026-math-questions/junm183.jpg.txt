@@ -1,0 +1,5 @@
+[ Meo ] Triangles ABC and DEF are similar, where A corresponds to D and B
+corresponds to E. The measure of angle F is 65* and AB = DE. Which of the
+following must be true?
+I. The measure of angle C' is 13°.
+II. 5BC = EF.

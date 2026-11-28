@@ -1,0 +1,5 @@
+[Meo ] Two types of fish will be added to a pond: bluegill and largemouth bass. Based
+on ecological guidelines, the number of bluegill added to the pond will be 10 times the
+number of largemouth bass added to the pond. If a total of 3, 410 fish will be added to
+the pond, how many of these will be largemouth bass?
+310

@@ -1,0 +1,3 @@
+in the xy-plane, an equation of circle R is (x + 8) + (y + 19) = 100. Circle S is obtained by shirting circle R to the right 3
+units. An equation defining circle S is (x + /) + (- A)* = 100, where h and k are constants. What is the value of h?
+5

@@ -1,0 +1,41 @@
+[Meo | Average DOC and TDN Concentrations in Rainwater Samples | Meo J
+Precipitation
+event
+5
+7
+11
+Meo
+14
+Rainwater
+type
+throughfall
+stemflow
+throughfall
+stemflow
+Average DOC
+concentration
+(mg/L)
+7.67
+44.61
+13.82
+106.17
+Average TDN
+concentration
+(mg/L)
+0.3
+1.46
+0.24
+Meo
+2.41
+Meo
+To investigate how the chemical composition of rainwater is affected by trees, a student
+consulted data collected during different precipitation events at sites in a deciduous forest
+in the northeastern United States. The student considered three types of rainwater
+samples: [ Meo ] regular (falling directly into a container), throughfall (passing through
+the tree canopy), and stemflow (flowing down tree branches and trunks). Noting that
+regular samples had average concentrations of 0.90 mg/L of dissolved organic carbon
+(DOC) and 0.19 mg/L of total dissolved nitrogen (TDN) across events, the student
+concluded that contact with trees alters the chemical composition of rainwater before it
+reaches the forest floor. [ Meo ]
+@DSATuz
+SOLVE ADAPTIVE TEST

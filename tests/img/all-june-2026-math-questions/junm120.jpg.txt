@@ -1,0 +1,9 @@
+[ Meo ]
+40x + 36y = 720
+Tom saved 40 dollars each month for x months, and Karla saved 36 dollars each month
+for y months. The given equation represents this situation, where Tom and Karla saved
+a total of 720 dollars. If Tom saved for 9 months, for how many months did Karla save?
+A 40
+20
+18
+10

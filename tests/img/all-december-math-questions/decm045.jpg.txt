@@ -1,0 +1,2 @@
+22: 1 = k(x + 5)
+in the given equation, l' and m are constants. The equation has infinitely many solutions. What is the value of in?

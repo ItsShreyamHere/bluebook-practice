@@ -1,0 +1,5 @@
+[ Meo ]
+= 4x - 13
+7x + y = 42
+The solution to the given system of equations is (x, y). What is the value of x + y?
+12

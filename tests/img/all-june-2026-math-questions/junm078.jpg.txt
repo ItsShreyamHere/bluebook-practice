@@ -1,0 +1,5 @@
+[ Meo]
+y = 9x2 - 54x + 45
+The given equation represents a parabola in the xy-plane. Which of the following
+equations that represent the same parabola displays the x-intercepts as constants or
+coefficients?

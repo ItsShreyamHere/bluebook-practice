@@ -1,0 +1,7 @@
+[Meo ] Which of the following expressions has a factor of x + 2b, where b is a positive
+integer constant?
+A 3x2 + 5x + 103
+3x2 + 26x + 106
+C
+3x2 + 42x + 10b
+3x2 + 47x + 106

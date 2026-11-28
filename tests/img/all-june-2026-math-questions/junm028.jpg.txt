@@ -1,0 +1,5 @@
+W
+Note: Figure not drawn to scale.
+[Meo] The figure shown is a right rectangular pyramid, where & = 10 units, w = 5
+units, and h = 11 units. What is the volume, in cubic units, of the pyramid?
+550/3

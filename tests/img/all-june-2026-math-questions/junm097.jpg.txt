@@ -1,0 +1,5 @@
+[ Meo ] The Southern Oscillation Index (SOI) predicts weather patterns in the Pacific
+Ocean. SOl values less than - 7 over a period of time predict a temporary decrease in
+the strength of the Pacific trade winds. Each of the following inequalities represents SOI
+values, s, over a certain period of time. Which inequality represents SOl values that
+predict a temporary decrease in the strength of the Pacific trade winds?

@@ -1,0 +1,4 @@
+2 cus(90 - a) •cost - sin(a - y) • sin(90 - b)*
+In the given expression, a and b are constants such that sin a - 0.50,
+cosb* = 0.99, and 0 - b 90. What is the value of the given expression
+when y = 0?

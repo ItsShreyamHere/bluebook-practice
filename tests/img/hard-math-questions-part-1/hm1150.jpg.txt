@@ -1,0 +1,3 @@
+f(x) = 5x2 + 60x + 181
+The function g is defined by g(x) = f(x + 8). What is the minimum value of
+g(x)?

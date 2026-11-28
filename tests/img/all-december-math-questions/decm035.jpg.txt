@@ -1,0 +1,7 @@
+1
+16
+2 28
+3
+t!
+The table shows three values of x and their corresponding values of y for the equation y = 6(2) + 4. In the table, a is a
+constant. What is the value of a?

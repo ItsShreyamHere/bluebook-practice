@@ -1,0 +1,6 @@
+6x - 3y = 5
+The given equation is one equation in a system of to linear equations. If the system of
+equations has at least one solution, which of the following equations could be the other
+equation in the system?
+I. 9x - 4.5y - 7.5
+II. 9r - 4.5y - 7.5

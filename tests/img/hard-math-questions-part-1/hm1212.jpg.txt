@@ -1,0 +1,4 @@
+The equation N(m) = 63(Q) * gives the predicted population N(m), in
+thousands, of a certain bacteria colony m minutes after the initial
+measurement, where Q is a constant greater than 1. The predicted population
+increases by p% every 180 seconds. What is the value of p in terms of Q?

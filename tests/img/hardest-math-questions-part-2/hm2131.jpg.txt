@@ -1,0 +1,3 @@
+f(x) = 3d(26x + 27) + 18
+Which of the following represents the x-intercept of the graph of y = f(x) + 6
+in the xy-plane, where d is a constant?

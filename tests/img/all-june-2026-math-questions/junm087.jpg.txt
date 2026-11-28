@@ -1,0 +1,5 @@
+[Meo 1 A cube has an edge length of 31 inches. What is the volume, in cubic inches, of
+the cube?
+124
+961
+5, 766

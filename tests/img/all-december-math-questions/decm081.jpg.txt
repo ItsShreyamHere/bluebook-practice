@@ -1,0 +1,15 @@
+y < 15x - 13
+For which of the forowing tables are all the values o+ & and their corresponding values of y solutions to the given inequality?
+.r
+26
+90
+86
+B
+2
+26
+56
+86
+2
+43
+73
+103

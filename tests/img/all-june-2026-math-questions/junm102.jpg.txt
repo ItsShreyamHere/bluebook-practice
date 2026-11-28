@@ -1,0 +1,14 @@
+Note: Figure not drawn to scale.
+[ Meo ] The figure shown is a trirectangular tetrahedron, a three-dimensional figure
+with four triangular faces, three of which are right triangles. A chemistry professor uses
+trirectangular tetrahedrons to create large-scale models of various carbon-based
+molecules. The base of one of these tetrahedrons is an isosceles right triangle whose legs
+each have length 12 inches (in). The height of this tetrahedron is 24 in. Which of the
+following is closest to the volume of this tetrahedron, in pints? (Note: 1 pint = 0.5 quarts;
+use 1 quart = 57.75 in?
+. The volume of a trirectangular tetrahedron is equal to gSh,
+where S is the area of its base and h is its height.)
+19.95
+B 119.69
+C
+576.00

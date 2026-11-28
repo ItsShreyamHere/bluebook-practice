@@ -1,0 +1,3 @@
+In a soccer league, each team earns 1 point for each game the team plays that ends in a draw and 3 points for each game the
+team wins. A certain team in this league has earned 46 points. Which equation represents this situation, where d represents
+the number of games this team has played that ended in a draw and w represents the number of games this team has won?

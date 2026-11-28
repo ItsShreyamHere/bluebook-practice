@@ -1,0 +1,4 @@
+To purchase a used car at a total price of 13.000 dollars, a onetime down payment is required. and then fixed monthly
+payments are made for the remaining amount owed for the car. The equation 13.000 - 2,600 + 260t represents this
+situation, where t is the number of tixed monthly payments that are made. Which of the following is the best interpretation ot
+260 in this context?

@@ -1,0 +1,5 @@
+In triangle FGH and triangle KLM, the measures of angles G and L are each
+30°. The lengths of GH and LM are each 34 centimeters, and
+GH = LA
+Which additional piece of information would be necessary to prove that triangle
+FGH is congruent to triangle KLM?

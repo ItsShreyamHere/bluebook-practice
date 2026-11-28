@@ -1,0 +1,2 @@
+(2 + 4) (2 - 6) = 0
+What are all possible solutions to the given equation?

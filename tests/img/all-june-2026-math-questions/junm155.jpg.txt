@@ -1,0 +1,4 @@
+[ Meo ]
+5(x) = 9(2) + 4)
+The function f is defined by the given equation. For all values of x, the value of f(x) is
+greater than k, where k is a constant. What is the greatest possible value of k?

@@ -1,0 +1,13 @@
+[ Meo]
+P(x) = 131 - 3x
+The function p shown gives the number of blank sheets of paper, p(x), remaining in a
+printer x days after the printer had been loaded with paper. Which statement is the best
+interpretation of p(5) = 116?
+The number of blank sheets of paper remaining in the printer decreased by a
+total of 5 sheets after 116 days.
+There were 5 blank sheets of paper remaining in the printer 116 days after the
+printer had been loaded with paper.
+There were 116 blank sheets of paper remaining in the printer 5 days after the
+printer had been loaded with paper.
+D The number of blank sheets of paper remaining in the printer decreased by a
+total of 116 sheets after 5 days.

@@ -1,0 +1,4 @@
+1, 000 dollars. Each month for the next 50 months, the value of the camera decreased
+by 3% of the previous month's value. Which equation represents this situation, where u
+is the value of the camera, in dollars, m is the number of months since Marko
+purchased the camera, and m ≤ 50?

@@ -1,0 +1,3 @@
+The percent increase in mass of a certain red kangaroo from 80 days old to 160
+days old was 676%. If this red kangaroo's mass was k grams at 80 days old,
+which expression represents its mass, in grams, at 160 days old?

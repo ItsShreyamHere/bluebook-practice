@@ -1,0 +1,9 @@
+[ Meo 1 At a convention center, there are a total of 275 visitors. Each visitor is located in
+either room A, room B, or room C. If one of these visitors is selected at random, the
+probability of selecting a visitor who is located in room A is 0.44, and the probability of
+selecting a visitor who is located in room B is 0.16. How many visitors are located in
+room C?
+19
+40
+77
+110

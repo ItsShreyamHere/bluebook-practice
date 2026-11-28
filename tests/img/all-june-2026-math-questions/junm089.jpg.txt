@@ -1,0 +1,9 @@
+[ Meo ]
+y = (x - 8) (x + 5)
+y = 2x - 16
+A solution to the given system of equations is (x, y) = (a, b). Which of the following
+could be the value of a?
+-8
+-5
+5
+8

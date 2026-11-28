@@ -1,0 +1,5 @@
+[ Meo ]
+f (r) = 18 + 3r
+The function f represents the total cost, in dollars, of attending a carnival when r rides
+are ridden. How many rides can be ridden for a total cost of 87 dollars?
+23

@@ -1,0 +1,4 @@
+[ Meo ] Triangle ABC is similar to triangle DEF, where angle A corresponds to angle
+D and angle C' corresponds to angle F. Angles C and F are right angles. If
+tan (A) = 50, what is the value of tan(E)?
+27/50

@@ -1,0 +1,18 @@
+[ Meo ]
+X
+1
+2
+3
+Meo
+4
+f(x)
+Meo
+7, 000
+2, 800
+1,120
+448
+For the function f, the table shows four values of x and their corresponding values of
+f(x). Which of the following could describe this function?
+A
+Increasing linear
+B Decreasing linear

@@ -1,0 +1,3 @@
+f(x) = (a -a)(r - b)
+The function fis defined by the given equation. where a and b are integer constants. If
+f(32) > 0. f(35) < 0. and f(38) > 0. which of the following could be the value of a + b?

@@ -1,0 +1,3 @@
+For groups of 5 or more people, a tour guide charges 9 for the first person in the
+group and 6 for each additional person. Which function g gives the total charge,
+in dollars, for a tour with a group of n people, where n ≥ 5?

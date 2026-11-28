@@ -1,0 +1,3 @@
+For a certain rectangular region. the ratio of its length to its width is 10 to 4. If the width of
+the rectangular region increases by 7 units. how must the length change to maintain this
+ratio?

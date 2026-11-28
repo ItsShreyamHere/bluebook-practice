@@ -1,0 +1,3 @@
+The function g is defined as 9(x) - (2+11)(2-6) If g(a + 5) = 0, where
+a is a constant, what is the value of a?
+Inter your answer teg. 5.566. -5.566. 23. -231

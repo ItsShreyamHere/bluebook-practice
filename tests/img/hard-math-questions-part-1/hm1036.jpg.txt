@@ -1,0 +1,3 @@
+For each of two rectangles, the ratio of the rectangle's length to its width is 10 to b.
+The width of rectangle X is 16.5 times the width of rectangle Y. How does the length
+ot rectangle& compare to the length of rectangle 1?

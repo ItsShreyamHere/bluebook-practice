@@ -1,0 +1,10 @@
+210
+126
+168
+Note: Figure not drawn to •cale
+Angle upper Z is a right angle.
+The length of side upper X upper Y is 210.
+The length of side upper Y upper Z is 126.
+The length of side upper Z upper X is 168.
+Note: Figure not drawn to scale.
+What is the value of tan X in the triangle shown?

@@ -1,0 +1,11 @@
+been omitted. The axis is divided into 5 equal intervals.
+The vertical axis is labeled Number of objects. It ranges from 0 to 12 in increments of 2.
+The histogram has 5 bins.
+The Number of objects data for the 5 bins are as follows:
+5 to less than 6: 2
+6 to less than 7: 3
+7 to less than 8: 10
+8 to less than 9: 3
+9 to less than 10: 2
+The mean weight of the objects in group A is equa, to 2.9, and the mean weight of the objects in group B is equal to 7.9
+Which of the following statements about the standard deviations of weight for the objects in these two groups is true?

@@ -1,0 +1,3 @@
+1.*) = 4x* + 16x + 22
+The function fis defined by the given aquation. The function h is defined by h(x) = /(e) + 9. What is the mininuil value of
+h (x)?

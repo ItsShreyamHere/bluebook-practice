@@ -1,0 +1,5 @@
+5
+Mark for Review
+If n and k are numbers greater than 1 and n' is equivalent to k2,
+for what value of a is n2a+1 equal to k?
+Enter your answerie 2. 8.366. -8.506. 2 3. -231

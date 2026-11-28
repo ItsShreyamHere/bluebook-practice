@@ -1,0 +1,7 @@
+[ Meo ] In each of the following data sets of 5 values, p is a constant. Which of these
+data sets has the largest standard deviation?
+A p- 1,p - 1,p,p + 1,p + 1
+в р - 2,р, р. р, р + 2
+C
+P.p.p,p.p
+p - 4, p - 2, p.p + 2, p + 4

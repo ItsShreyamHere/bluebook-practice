@@ -1,0 +1,4 @@
+[ Meo ]
+x2 + (Vk - 3)x + 26 = 0
+In the given equation, k is a constant. The equation has exactly one real solution. What
+is the value of k?

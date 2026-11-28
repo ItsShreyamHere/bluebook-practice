@@ -1,0 +1,20 @@
+-1607
+- 120-
+- 80-
+- 10-
+•
+-4
+-3
+-2
+-1
+1
+2
+3
++ x
+4
+[ Meo] The scatterplot shows the relationship between z and y for the 10 data points in
+data set A. Data set B is created by multiplying the y-value of each data point from data
+set A by 30. Which of the following equations is the most appropriate model for data set
+B?
+A y = 5(2.04)*
+y = 149(2.04)*

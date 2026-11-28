@@ -1,0 +1,3 @@
+Which expression is equivalent to
+32-27
+where * > 97

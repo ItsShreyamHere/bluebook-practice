@@ -1,0 +1,3 @@
+g(x) = x3 + ax? + bx + c
+The function g is defined by the given equation, where a, b, and c are integer
+constants. The zeros of the function are -2, -7, and 6. What is the value of a?

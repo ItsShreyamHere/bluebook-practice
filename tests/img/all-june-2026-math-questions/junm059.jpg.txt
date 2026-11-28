@@ -1,0 +1,7 @@
+[ Meo ]
+x - a = (x - a) (x - 27)
+Which of the following are solutions to the given equation, where a is a constant and
+a > 28?
+I. a
+II. 27
+III. 28

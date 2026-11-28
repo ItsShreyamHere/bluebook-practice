@@ -1,0 +1,5 @@
+19
+a Mark for Review.
+A right triangular pyramid has exactly six edges. Each of these edges is 96
+centimeters long. If the surface area of the pyramid is kv3 square
+centimeters. what is the value of k?

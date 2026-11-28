@@ -1,0 +1,5 @@
+20
+Mark for Review
+Function fis a quadratic function. The graph of y = f(2:) in the xy plane has a vertex at
+(4, - 6). contains the point (3, -8). and has a y intercept at (0, a). The graph of c = 5 • f(2)
+has a y-intercept at (0, b). What is the positive difference between a and b?

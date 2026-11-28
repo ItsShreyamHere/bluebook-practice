@@ -1,0 +1,6 @@
+A company developed a plan to set the selling price of a product. The company
+determined that for a selling price of $150.00, zero products would be sold. For
+each $2.50 decrease in the selling price, the number of products sold would
+increase by one. For a revenue of exactly $2, 187.50, which of the following
+could be the number of products sold? (
+revenue = price x number of products sold)

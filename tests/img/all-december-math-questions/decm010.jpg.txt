@@ -1,0 +1,11 @@
+-4
+0
+8
+/ (2) - $
+- 2
+For a rational function f, the table shows three values of i and their corresponding values of f(x). Which of the following
+could be the graph of y = f(r)?
+=2
+-
+2
+NAND

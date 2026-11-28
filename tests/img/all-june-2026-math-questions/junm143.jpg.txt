@@ -1,0 +1,12 @@
+b
+35
+V
+W
+d
+55
+Z
+Note: Figure not drawn to scale.
+[Meo ] In triangle XY Z, a line segment VW is parallel to X Z, with VW = 35 and
+X Z = 55, as shown in the figure. If YV = a, V X = c, YW = b, and W Z = d, and
+we are given 4 = k and & = k, what is the value of k?
+7

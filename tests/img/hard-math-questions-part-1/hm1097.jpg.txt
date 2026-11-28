@@ -1,0 +1,5 @@
+For triangle PQR and triangle STU, angles P and S each measure 30°,
+QR = 16 and TU = 12. Which additional piece(s) of information is(are)
+sufficient to prove that triangle PQR is similar to triangle STU?
+I. The length of PQ is the length of ST.
+II. The length of PR is the length of SU.

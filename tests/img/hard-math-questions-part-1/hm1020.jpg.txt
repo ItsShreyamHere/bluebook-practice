@@ -1,0 +1,5 @@
+31(r - n)
+31y - 31n
+One of the equations in a system of no linear equations is given. where a is a positive
+constant. The system has no solution. Which equation could be the second equation in this
+system?

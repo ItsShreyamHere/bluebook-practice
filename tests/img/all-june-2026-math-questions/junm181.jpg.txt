@@ -1,0 +1,5 @@
+[ Meo ]
+(d - 33) (d + 33) - 9 = -9
+What is a solution to the given equation?
+33
+-33

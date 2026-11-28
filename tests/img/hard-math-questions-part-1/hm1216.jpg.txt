@@ -1,0 +1,4 @@
+f(x) = 66(b)x
+In the given function, b is a positive constant. For every increase in the value of
+x by 1, the value of f(x) increases by c%, where 0 < c < 100. Which
+expression gives the value of c in terms of b?

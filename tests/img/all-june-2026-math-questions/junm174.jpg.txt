@@ -1,0 +1,9 @@
+[Meo I A function p estimates that there were 2, 500 whales in a population in 1998.
+Each year from 1998 to 2010, the function estimates that the number of whales in this
+population increased by 7% of the number of whales in the population the previous
+year. Which equation defines this function, where p(x) is the estimated number of
+whales in the population x years after 1998?
+А р(x) = 2,500(7)*
+в р(х) = 2, 500(1.93)*
+P(x) = 2, 500(1.07)*
+D р(х) = 2, 500(0.93)*

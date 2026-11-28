@@ -1,0 +1,2 @@
+In triangle XY 2, the measure of angle X is 90. Point W lies on segment Y Z, and segment W X is perpendicular to
+segment Y Z. The length of segment WY is 608, and the length of segment W X is 501. What is the-value. of tan 2?

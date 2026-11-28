@@ -1,0 +1,8 @@
+[ Meo ] An online store is offering two different discounts on its sweaters: a bulk
+discount for large orders and a coupon discount. For orders of n sweaters, where 10 <
+n < 50, a bulk discount of n% off the original price of 32 dollars is applied to the price
+of each sweater. If a coupon is applied to the order, a discount of an additional 2 dollars
+is applied to the price of each sweater, after the bulk discount is applied. For a certain
+order with both the bulk discount and the coupon discount applied, the total price after
+the discounts for the sweaters purchased was 612 dollars. How many sweaters were
+purchased in this order?

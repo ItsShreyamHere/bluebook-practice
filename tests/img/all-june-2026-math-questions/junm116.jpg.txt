@@ -1,0 +1,8 @@
+[ Meo ]
+y = 13x + 6
+The first equation in a system of two linear equations is given. The system has no
+solution. The second equation in the system can be written as y = mx + b, where m
+and b are constants. Which of the following CANNOT be the value of b?
+HKO
+D
+13

@@ -1,0 +1,5 @@
+[ Meo ] In a certain colony, one of the bees is a queen bee. Of the bees in this colony that
+are not the queen bee, 85% are worker bees, and the remaining bees are drones. If
+there are 11, 004 drones in this colony, what is the total number of worker bees in this
+colony?
+62356

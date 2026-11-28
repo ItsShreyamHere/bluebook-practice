@@ -1,0 +1,4 @@
+[ Meo 1 A machine makes 3-inch, 7-inch, and 10-inch parts. During a certain day, the
+number of 3-inch parts that the machine makes is 5 times the number n of 7-inch parts,
+and the number of 10-inch parts is 4. During this day, the machine makes 100 parts
+total. Which equation represents this situation?

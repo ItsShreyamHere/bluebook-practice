@@ -1,0 +1,5 @@
+[ Meo ] The estimated fuel cost C(x), in dollars, to drive a vehicle 100 kilometers is
+given by the function C (x) = 0.0021x2 - 0.278x + 14.14, where x is the average
+speed, in kilometers per hour, of the vehicle. If the function C is graphed in the xy-
+plane, where y = C(x), what is the best interpretation of the point (60, 5.02) on the
+graph?

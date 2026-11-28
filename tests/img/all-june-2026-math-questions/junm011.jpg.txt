@@ -1,0 +1,14 @@
+[ Meo ] Rattlesnakes do not lay eggs but give birth to live young. For the last three years,
+a rattlesnake at a zoo gave birth to one litter per year. The table shows the number of
+rattlesnakes in each of these three litters.
+Litter number
+1
+2
+3
+Number of rattlesnakes
+13
+11
+Meo
+15
+Meo
+What is the mean number of rattlesnakes per litter for these three litters?

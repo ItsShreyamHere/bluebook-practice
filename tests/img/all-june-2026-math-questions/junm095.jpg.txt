@@ -1,0 +1,22 @@
+[ Meo ]
+Time (years)
+0
+Meo
+1
+2
+Meo
+Total amount (dollars)
+Meo
+959.00
+Meo
+963.80
+968.61
+Sam opened a savings account at a bank. The table shows the exponential relationship
+between the time t, in years, since Sam opened the account and the total amount n, in
+dollars, in the account. If Sam made no additional deposits or withdrawals, which of the
+following equations best represents the relationship between t and n?
+A
+n = 0.005(1 ÷ 959)*
+n = 959(1 + 0.005)*
+C
+n = (1 + 0.005)t

@@ -1,0 +1,2 @@
+[Meo ] The expression 7(9x + 13)(x - 3) - (5x + 19) can be written in the form
+ax? + bx + c, where a, b, and c are constants. What is the value of b?

@@ -1,0 +1,11 @@
+The moon Dia orbits Jupiter in the same direction that the
+planet rotates.
+_ Dia's orbit is described as prograde.
+Erinome, another of Jupiter's moons, orbits in the opposite
+direction, so its orbit is described with the opposite term:
+retrograde.
+WX: C196422
+WX: ci9
+1984220
+98422c
+MINALID TR

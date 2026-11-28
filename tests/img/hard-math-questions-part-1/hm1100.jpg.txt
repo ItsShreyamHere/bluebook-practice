@@ -1,0 +1,10 @@
+22
+Mark for Review
+Triangle QRS is similar to triangle F'GH such that Q, R, and S
+correspond to F, G, and H, respectively. Each side of triangle FGH has
+I the length of its corresponding side in triangle QRS. In triangle
+4
+FGH, the measure of angle F is 35°, the measure of angle G is 8°, and
+FG = a. In triangle QRS, the measure of angle Q is b° and QR = 20.
+What is the value of a + b?
+Enter your answer teg. 5.566. -5.566, 213. -2.31

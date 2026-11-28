@@ -1,0 +1,7 @@
+16
+Mark for Review
+The function p is defined by p(x) = a (x + 6)? - b)((x + 6) 2 - c),
+where a, b, and c are constants. In the xy-plane, the graph of y = p(x)
+passes through the points (-7, 24) and (0, 899). What is the value of
+p(-12) + p(-5)?
+Enter your answer te.g. 5.506. -9.566. 2:3. -2:31

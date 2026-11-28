@@ -1,0 +1,5 @@
+A researcher is designing a study to investigate the average number of hours students at a high school spend reading per day.
+The researcher will report an estimated average number of hours students at the high school spend reading per day with an
+associated margin of error. The researcher is considering using a random sample of either 115 or 230 students from the high
+school. Which of the following would be the most likely effect of using the larger random sample compared to the smaller
+random sample?

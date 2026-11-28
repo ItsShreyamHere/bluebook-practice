@@ -1,0 +1,2 @@
+A polygon with 22 sides has a perimeter of 131 inches. The length of one side is 5 inches. The other 21 sides have equal
+lengths. What is the length, in inches, of one of the 21 sides with equal lengths?

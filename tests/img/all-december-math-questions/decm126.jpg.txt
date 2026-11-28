@@ -1,0 +1,6 @@
+I Mark for Review
+0.10x + 0.20y = 0.17(2 cy)
+The equation gives a volume a, in gallons, ot a 10% saltwater solution that could be mixed with a volume y. in gallons, or a
+20% saltwater solution to produce a 17% saltwater solution. According to this equation, what volume, in gallons, of the 20%:
+saltwater solution could be mixed with 90.0 gallons of the 10% saltwater solution to produce a 17% saltwater solution?
+Assume that the volume of the mixture is the sum of the volumes of the two solutions before they were mixed.)

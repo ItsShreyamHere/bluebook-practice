@@ -1,0 +1,2 @@
+A right square pyramid has a height of 12 inches and a volume of 196 cubic inches. What is the
+perimeter, in inches, of the base of this pyramid?

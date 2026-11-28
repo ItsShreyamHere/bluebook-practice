@@ -1,0 +1,6 @@
+16
+Mark for Reviev:
+ar? - 1302 + c
+In the given expression. a and c are positive constants. If pr - q is a tactor of
+the expression. where pand q are positive constants. what is the greatest
+possible value of ar?

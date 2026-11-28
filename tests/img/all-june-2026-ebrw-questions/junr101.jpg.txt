@@ -1,0 +1,44 @@
+[Meo | Projected Annual Costs and Profits of Biofuel Profit Models (in dollars) I
+Meo ]
+Method
+Total
+revenue
+Total cost
+Heuristic
+Meo
+Lexicographic
+Proposed
+LCFS
+revenue
+Meo
+6,837,474
+Meo
+9,878,474
+11,157,472
+Meo
+37,957,674
+40,998,474
+42,277,472
+30,528,134
+30,528,134
+Meo
+30,933,469
+Total
+profit
+Meo
+7,429,540
+10,470,340
+Meo
+11,344,003
+Meo
+Biofuels typically emit less carbon than do fossil fuels. In California, biofuel
+manufacturers have two revenue sources: biofuel sales and LCFS (low carbon fuel
+standard) credits purchased from them by companies producing fuel that falls short of
+California's emission standards. [Meo J Given the interplay between these revenue
+streams, Meltem Denizel et al. [ Meo ] examined three models for how a biofuel firm
+might maximize profit: [ Meo ] the industry-standard heuristic model, a lexicographic
+model, and a model proposed by the researchers. They concluded that although their
+model maximized profit, it might not be ideal for firms that need to minimize cash
+outflows. [ Meo ]
+@DSATuz
+SOLVE ADAPTIVE TEST

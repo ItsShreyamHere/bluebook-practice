@@ -1,0 +1,26 @@
+Module 1
+Hide
+Mark for Review
+The weight of each object in two groups, A and B. was recorded. The histograms represent the distributions of weight. in
+grams, for the objects in groups A and B.
+Group A
+Group B
+12
+10
+12
+10
+2
+0
+012 3 45
+Weight (grams)
+05 678
+910
+Weight (grams)
+Group A:
+The horizontal axis is labeled Weight, in grams. It ranges from 0 to 5 and is divided into 5 equai intervals.
+in grams. It ranges
+The vertical axis is labeled Number of objects. It ranges from 0 to 12 in increments of 2.
+The histogram has 5 bins.
+The Number of objects data for the 5 bins are as follows:
+O to less than 1: 6
+1 to less than 2- 3

@@ -1,0 +1,7 @@
+A set designer is hammering nails along the top edge of a wall with a length of
+3x feet, where x is an integer, that will be used to hang garland. The designer
+hammers the first nail at the left edge of the wall. The designer then hammers
+an additional nail every& feet along the entire length of the wall, starting from
+the first nail and with the last nail being hammered at the right edge of the wall.
+Which equation best represents this situation, where y is the number of nails
+the designer hammers along the entire length of the wall?

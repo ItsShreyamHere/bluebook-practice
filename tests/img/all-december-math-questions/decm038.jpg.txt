@@ -1,0 +1,2 @@
+A circle in the xy-plane has its center at (-7,2), and the point (1, -2) lies on the circle. Which equation represents this
+circle?

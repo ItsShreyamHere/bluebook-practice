@@ -1,0 +1,35 @@
+Student-Produced Response Directions
+• If you find more than one correct answer, enter only one answer.
+• You can enter up to 5 characters for a positive answer and up to 6 characters (including
+the negative sign) for a negative answer:
+• If your answer is a fraction that doesn't fit in the provided space, enter the decimal
+equivalent.
+• If your answer is a decimal that doesn't fit in the provided space, enter it by truncating
+or rounding at the fourth digit.
+• If your answer is a mixed number (such as 3½), enter it as an improper fraction (7/2) or
+its decimal equivalent (3.5).
+• Don't enter symbols such as a percent sign, comma, or dollar sign.
+Examples
+Answer Acceptable ways to enter answer
+Unacceptable: will NOT receive credit
+Mark lor Revipw
+Circle A in the xy-plane has the equation (x + 9)º + (y - 9)2 = 4.
+Circle B has the same center as circle A. The radius of circle B is two
+times the radius of circle A. The equation defining circle B in the xy-
+plane is (x + 9) + (y - 9)? = k, where k is a constant. What is the
+value of k?
+Ente tear cong
+3.5
+2/3
+3.5
+3.50
+7/2
+2/3
+.6666
+.6667
+0.6661
+31/2
+3 1/2
+0.66
+.66
+0.67

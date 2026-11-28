@@ -1,0 +1,32 @@
+Student-Produced Response Directions
+• If you find more than one correct answer. enter only one answer:
+• You can enter up to 5 characters for a positive answer and up to 6 characters (including
+the negative sign) for a negative answer.
+• If your answer is a fraction that doesn't fit in the provided space, enter the decimal
+equivalent.
+• If your answer is a decimal that doesn't fit in the provided space, enter it by truncating
+or rounding at the fourth digit.
+• If your answer is a mixed number (such as 3½), enter it as an improper fraction (7/2) or
+its decimal equivalent (3.5).
+• Don't enter symbols such as a percent sign, comma, or dollar sign.
+Examples
+Answer Acceptable ways to enter answer
+Unacceptable: will NOT receive credit
+6
+Work for Revow
+The area of a rectangular region is increasing at a rate of 180 square
+centimeters per hour: What is this rate, in square meters per minute? (
+1 meter = 100 centimeters)
+3.5
+2/3
+3.5
+3.50
+7/2
+2/3
+.6666
+.6667
+31/2
+3 1/2
+0.66
+.66
+0.67

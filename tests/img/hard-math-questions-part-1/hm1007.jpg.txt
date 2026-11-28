@@ -1,0 +1,5 @@
+f(x) = k(1.84)*
+The function f is defined by the given equation, where k is a constant. The value
+of f(x) increases by p% for every increase of x by 1. For which of the following
+functions, where k is a constant, does the value of g(x) increase by p% for
+every increase of x by 4?

@@ -1,0 +1,15 @@
+21
+I Mark for Review
+Each of the following frequency tables represents a data set. Which data set has the
+greatest mean?
+ARC
+-
+Value Frequency
+60
+70
+80
+90
+2
+3
+4
+5

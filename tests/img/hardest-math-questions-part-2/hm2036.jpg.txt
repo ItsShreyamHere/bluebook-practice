@@ -1,0 +1,4 @@
+144
+Mark for Review
+A circle in the xy-plane has its center at (- 4, 4) and has a radius of 6. An equation of this circle is
+a2 + y + ar + by + c 0, wherea, b, and c are constants. What is the value of c?

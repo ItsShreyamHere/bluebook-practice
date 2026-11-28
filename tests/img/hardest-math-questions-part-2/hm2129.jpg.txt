@@ -1,0 +1,6 @@
+23
+Mark for Review
+nx? - 16x = 26x2 - 8
+In the given equation, n is an integer constant. If the equation has two
+distinct real solutions, what is the greatest possible value of n?
+Enter four answer te... 5.566. -5.566. 210, -237

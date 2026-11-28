@@ -1,0 +1,9 @@
+[ Meo]
+y = 2x2 - 24x + 54
+The given equation represents a parabola in the xy-plane. Which of the following
+equations that represent the same parabola displays the x-intercepts as constants or
+coefficients?
+A y = 2(x2 - 12x) + 54
+в y = 2х (2 - 12) + 54
+C y = 2(x - 6)2 - 18
+y = 2(x - 9)(x - 3)

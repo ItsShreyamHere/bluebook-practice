@@ -1,0 +1,8 @@
+[ Meo ] The graph of a polynomial function y = f(x) in the xy-plane passes through
+the point (9, 5). What is the value of f (9)?
+5
+B
+9
+14
+D
+45

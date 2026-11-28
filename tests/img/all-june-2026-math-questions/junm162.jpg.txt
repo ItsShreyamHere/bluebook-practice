@@ -1,0 +1,10 @@
+B'
+A'
+Note: Figures not drawn to scale.
+C'
+[ Meo ] Triangles ABC' and A'B'C' are shown. Triangle ABC' is dilated by a scale
+factor of 6 to form triangle A'B'C". If the length of AB is 18, what is the length of A'B'
+?
+3
+6
+24

@@ -1,0 +1,13 @@
+8
+Mark for Review
+In the xy-plane, a unit circle with center at the origin O contains point
+A with coordinates (1, 0) and point B with coordinates
+(
+V34 ' -
+V34
+). If the measure of angle AOB is p radians, what is the
+value of
+cos p
+?
+sin p
+Enter your answer te.a. 5.566. -3.566. 2.3. -215)

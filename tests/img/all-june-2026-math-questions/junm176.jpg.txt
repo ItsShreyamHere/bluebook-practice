@@ -1,0 +1,4 @@
+[Meo 1 A marine biologist designed an aquarium for dolphins in the form of a right
+linder with a depth of 12 feet and a volume of 145, 800 cubic feet. What is the volume
+of this aquarium, in cubic yards? (1 yard = 3 feet)
+5400

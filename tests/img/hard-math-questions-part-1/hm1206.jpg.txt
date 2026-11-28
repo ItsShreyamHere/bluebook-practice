@@ -1,0 +1,3 @@
+In the xy-plane, a circle has center C with coordinates (h, k). Points A and B lie
+on the circle. Point A has coordinates (h + 1, k + V230), and LACB is a right
+angle. What is the length of AB?

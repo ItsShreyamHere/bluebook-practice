@@ -1,0 +1,27 @@
+Minimum and Maximum Depths of Stony Coral Species in
+Caribbean and Indo-Pacific Waters
+Species
+Minimum
+Maximum
+Location depth (meters) depth (meters)
+Acropora awi
+Indo-
+Pacific
+Indo-
+0
+5
+Indophyllia
+macassarensis
+20
+25
+Pacific
+Isophyllia rigida
+Caribbean
+3
+20
+Scolymia cubensis Caribbean
+10
+92
+A marine biologist is researching four stony coral species in
+Caribbean and Indo-Pacific waters, focusing on sightings of
+these species in the shallow zone (less than 30 meters below

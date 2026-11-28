@@ -1,0 +1,6 @@
+18
+El Mark ta Reven
+The quadratic function y models the dept, in meters, below the surface of the water of a Weddell seal t minutes after the
+seal entered the water during a dive. The function estimates that the seal reached its maximum depth of 382.2 meters 7
+minutes after it entered the water and then reached the surface of the water 14 minutes after it. entered the water. Based on
+the function, what was the estimated depth, to the nearest meter, of the sea. 10 minutes after it entered the water?

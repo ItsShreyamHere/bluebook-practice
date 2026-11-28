@@ -1,0 +1,6 @@
+X
+2.6
+4.7
+Note: Figure not drawn to scale.
+[ Meo 1 For the right triangle shown with legs of length 2.6 and 4.7 and hypotenuse of
+length x, the value of x is between which two consecutive integers?

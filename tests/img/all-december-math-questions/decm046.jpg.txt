@@ -1,0 +1,1 @@
+The function h is defined by h (x) = 100x - 80. What is the value of h(x) when x = 4?

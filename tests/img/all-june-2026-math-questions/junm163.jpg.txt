@@ -1,0 +1,4 @@
+[ Meo ]
+7x (5x - 17) (5x - u) = 0
+In the given equation, u is a positive constant. The sum of the solutions to the equation
+is 8. What is the value of u?

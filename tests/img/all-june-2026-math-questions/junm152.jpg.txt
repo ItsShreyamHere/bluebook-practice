@@ -1,0 +1,5 @@
+[ Meo ]
+3(2 + 3-28) = 32
+In the given equation, b is a constant. The equation has infinitely many solutions. What
+is the value of b?
+84

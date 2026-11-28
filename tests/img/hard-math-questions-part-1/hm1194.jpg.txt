@@ -1,0 +1,5 @@
+17
+Mare for Review
+The tunction fis detined by f(x) - at + b. where a and bare constants and a > 0
+. In the xy plane. the graph ot y — f(z) has ay intercept at (0, 20) and passes
+through the point (2, 43). What is the value of a b?

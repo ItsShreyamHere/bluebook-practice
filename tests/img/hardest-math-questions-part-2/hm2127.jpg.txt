@@ -1,0 +1,4 @@
+The function f is defined by f(x) = 11x3. The graph of y = f(x) + c in the
+xy-plane, where c is a positive integer constant, has an x-intercept at (r, 0) and
+a y-intercept at (0, t), where r and t are constants. Which of the following must
+be true about r and t?

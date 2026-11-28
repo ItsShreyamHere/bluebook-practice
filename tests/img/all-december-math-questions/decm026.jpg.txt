@@ -1,0 +1,2 @@
+A triangle has a base length of 80 centimeters and a height of 40 centimeters. Wat is the area, in square centimeters, of the
+triangle?

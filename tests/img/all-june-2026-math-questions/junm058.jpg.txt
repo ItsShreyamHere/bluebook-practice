@@ -1,0 +1,17 @@
+[ Meo ]
+-5
+Meo
+5
+10
+У
+Meo
+49 + 4k
+Meo
+49
+49 - 2k
+The table gives three values of x and their corresponding values of y, where k is a
+positive constant. There is a linear relationship between x and y. Which equation
+represents this relationship?
+A 2kx - 5y = 49 + 2k
+в 2kx - 5y = 245 + 10k
+C 2kx + 5y = 49 + 2k

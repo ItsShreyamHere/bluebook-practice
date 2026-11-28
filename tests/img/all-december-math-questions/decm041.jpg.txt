@@ -1,0 +1,3 @@
+On January 1, there were 236 views of a video posted on a social media site. Every 3 days after January I, the number of
+views of the video had increased by 60% of the number of views 3 days earlier. The function f gives the predicted number of
+views a days after January 1. Which equation defines f?

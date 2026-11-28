@@ -1,0 +1,4 @@
+[Meo ] Line k is defined by y = 6x + 7. Line j is perpendicular to line k in the xy-
+plane. What is the slope of line j?
+—7
+D 6

@@ -1,0 +1,4 @@
+[ Meo ]
+7х? (4x - 11)(4x - u) = 0
+In the given equation, u is a positive constant. The sum of the solutions to the equation
+is 9. What is the value of u?

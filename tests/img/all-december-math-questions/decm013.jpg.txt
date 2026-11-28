@@ -1,0 +1,12 @@
+A feal estate company offers a series of three webinars. 3,125 deople attended the first webinar. 56% of the people who
+attended the first webinar attended the second webinar, and 26% of the people who attended the first and second webinars
+attended the third webinar. How many people attended all three webinars?
+455
+84220
+C c198422c
+084
+Lici
+WX: c198422
+0198422
+X: c198422
+1020

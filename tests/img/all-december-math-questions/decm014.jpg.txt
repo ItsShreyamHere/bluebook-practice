@@ -1,0 +1,10 @@
+The scatterplot has 9 data points.
+The data points are in a linear pattern trending up from left to right.
+A line of best fit is shown:
+The line of best fit slants up from left to right.
+5 points are above the line of best fit.
+4 points are below the line of best fit.
+The line of best fit passes through the following coordinates:
+(0 comma 82)
+(10 comma 97)
+For how many of the 9 data points is the actual y-value greater than the y-value predicted by the line of best fit?

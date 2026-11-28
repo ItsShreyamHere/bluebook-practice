@@ -1,0 +1,18 @@
+[ Meo ]
+r + g < 39
+For which of the following tables are all the values of r and their corresponding values
+of g solutions to the given inequality?
+Meo
+2
+4
+34
+Meo
+36
+Meo
+38
+0
+2
+Meo
+9
+34
+38

@@ -1,0 +1,4 @@
+k - x = 28 - x
+In the given equation, k is a constant. The equation has exactly one real
+solution. What is the minimum possible value of 4k?
+inter vour answer te.g. 5.366. -3.560.2.3.-2:31

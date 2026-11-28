@@ -1,0 +1,11 @@
+Anerdsinzimestment accounboffous pGRAal interest rate for the first 6 mosAths
+the account is open followed by a lower interest rate for the remainder of the
+time the account is open. Bennett opened one of these accounts with an original
+account balance of $600 and did not make any other deposits or withdrawals. 6
+months after Bennett opened the account, the balance had increased by 0.4% of
+the original balance. 8 months after Bennett opened the account, the balance
+had increased by an additional 0.3% of the balance at the end of the first 6
+months. Every 2 months after the first 8 months, the balance had increased by
+an additional 0.3% of the balance 2 months before. Which of the following
+equations could represent the account balance B(x), in dollars, x months after
+the account was opened, where x ≥ 6?

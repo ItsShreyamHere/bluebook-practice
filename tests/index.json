@@ -10,14 +10,14 @@
   "title": "All December English questions",
   "file": "all-december-english-questions.json",
   "group": "Question banks",
-  "questions": 174,
+  "questions": 240,
   "hasKey": true
  },
  {
   "title": "All December Math questions",
   "file": "all-december-math-questions.json",
   "group": "Question banks",
-  "questions": 115,
+  "questions": 137,
   "hasKey": true
  },
  {
@@ -31,8 +31,8 @@
   "title": "All June 2026 Math questions",
   "file": "all-june-2026-math-questions.json",
   "group": "Question banks",
-  "questions": 159,
-  "hasKey": true
+  "questions": 190,
+  "hasKey": false
  },
  {
   "title": "Hard math questions, part 1",

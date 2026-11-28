@@ -1,0 +1,6 @@
+[ Meo ]
+y > 7x + k
+y < 9 - X
+In the given system of inequalities, k is a positive constant. Which of the following
+represents the x-coordinates of all the points (x, y) that satisfy this system in the xy-
+plane?

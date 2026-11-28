@@ -1,0 +1,10 @@
+[ Meo ]
+9(x) = 11}*
+If the given function g is graphed in the xy-plane, where y = g(x), what is the y-
+intercept of the graph?
+(0,11)
+B
+(0, 7)
+C
+(0, 77)
+D (0,4)

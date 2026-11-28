@@ -1,0 +1,7 @@
+1
+g(x) =
+(6(2)* + 7)
+11
+The function g is defined by the given equation. For all values of x, the value of
+g(x) is greater than k, where k is a constant. What is the greatest possible value
+of k?

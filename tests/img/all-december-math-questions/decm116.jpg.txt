@@ -1,0 +1,12 @@
+2
+9
+10
+12
+The parabola opens upward
+The vertex is at point (9 comma 0).
+The parabola passes through the following points:
+(8 comma 5)
+(9 comma 0)
+(10 comma 5)
+The graph of the equation ! - (& - n)*.
+. where n is an integer constant, is sown. What is the vate of n?

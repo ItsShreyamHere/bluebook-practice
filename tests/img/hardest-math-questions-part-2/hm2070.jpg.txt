@@ -1,0 +1,4 @@
+f(x) = 11x10 + 3x8
+9(x) = - 17x7 + 9x5
+The polynomial p(x) is defined as the product of the given polynomials, f(x)
+and g(x). What is the coefficient of x15 in p(x)?

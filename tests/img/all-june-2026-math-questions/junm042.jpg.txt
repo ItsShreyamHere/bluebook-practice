@@ -1,0 +1,10 @@
+[ Meo ]
+(x - 10)(x + 3) = 0
+How many distinct real solutions does the given equation have?
+A
+Zero
+B
+Exactly one
+Exactly two
+D
+Infinitely many

@@ -1,0 +1,2 @@
+A circle in the xy-plane has its center at (-1, 1). Line t is tangent to this circle at
+the point (7, - 6). Which of the following points also lies on line t?

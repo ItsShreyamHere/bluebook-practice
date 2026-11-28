@@ -1,0 +1,4 @@
+B 73 degrees
+107 degrees
+D
+197 degrees

@@ -1,0 +1,4 @@
+(4x + 10) (2x + 1) - (2x - 14)
+For all values of x, the given expression is equivalent to which of the following?
+I. 8x2 + 22x + 24
+II. 8x2 + 24x + 10 - 2x - 14

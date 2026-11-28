@@ -1,0 +1,9 @@
+Parallelogram ABCD is similar to parallelogram PQ RS. The length of each side of
+parallelogram PQRS is 2 times the length of its corresponding side of parallelogram
+ABCD. The area of parallelogram ABC'D is 30 square centimeters. What is the area, in
+square centimeters. of parallelogram PQRS?
+32
+60
+120
+D
+900

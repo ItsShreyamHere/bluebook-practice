@@ -1,0 +1,7 @@
+[ Meo ]
+f(x) = (x - a)(x - b)
+The function f is defined by the given equation, where a and b are integer constants. If
+f (11) > f(14) f(14) < and and f(17) > 0, what is one possible value of a + b?
+27
+28
+29

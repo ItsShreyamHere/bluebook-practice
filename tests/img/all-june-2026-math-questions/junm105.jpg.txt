@@ -1,0 +1,15 @@
+[ Meo ]
+t(x)
+14
+36
+49
+Meo
+25
+Meo
+For the linear function t, the table shows three values of x and their corresponding
+values of t(x). Function v is defined by v (x) = t(x) - 3. What is the x-intercept of the
+graph of y = u(x) in the xy-plane?
+iC
+(6,0)
+(5, 0)
+(2,0)

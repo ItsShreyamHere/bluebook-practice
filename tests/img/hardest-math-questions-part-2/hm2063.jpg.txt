@@ -1,0 +1,2 @@
+The length of a rectangle's diagonal is v 65, and the length of one of the
+rectangle's sides is 4. What is the perimeter of the rectangle?

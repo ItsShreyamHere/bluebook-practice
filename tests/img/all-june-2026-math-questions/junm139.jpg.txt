@@ -1,0 +1,25 @@
+- 8-
+6
+У
+- 101
+5
+-2-0
+-57
+10
+15
+-20
+-25+
+-30-
++
+- 35-
++
+-40 +
+2
+1
+6-
+H
+8-
+[ Meo ] What is an equation of the graph shown, where y = f(x)?
+A
+f(x) = x2 - 5
+B: f(x) = x2 - 4x - 5

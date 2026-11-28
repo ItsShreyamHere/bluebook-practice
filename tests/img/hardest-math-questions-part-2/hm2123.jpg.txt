@@ -1,0 +1,6 @@
+7x + 8y = 3
+The given equation is one equation in a system of two linear equations. If the
+system of equations has at least one solution, which of the following equations
+could be the other equation in the system?
+I. 10.5x + 12y = 4.5
+II. 10.5x - 12y = 4.5

@@ -1,0 +1,3 @@
+A dance studio charges an introductory fee for the first 3 lessons and then charges a fixed fee for each additional lesson. One
+student took 4 lessons and was charged $60. Another student took 16 lessons and was charged $300. Which function. f gives
+the total charge, in dollars, for any student who took x lessons, where x > 2?

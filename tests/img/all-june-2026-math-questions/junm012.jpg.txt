@@ -1,0 +1,8 @@
+[ Meo ] Hassan put up wire fencing along each edge of a rectangular garden with a
+length of x feet and a width of y feet. Hassan put up a total length of 22 feet of wire
+fencing. Which equation represents this situation?
+A
+xy = 22
+2xy = 22
+x + y = 22
+2x + 2y = 22

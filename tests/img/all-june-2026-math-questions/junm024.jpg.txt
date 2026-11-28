@@ -1,0 +1,4 @@
+[Meo I The equation 56 = 2x + 2y gives the perimeter of a rectangular garden that
+has length x, in feet, and width y, in feet. The width of the garden is 13 feet. What is the
+length, in feet, of the garden?
+15

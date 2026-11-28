@@ -1,0 +1,15 @@
+Number of City Residents Who Often Biked to
+Work in 2016
+City
+Number of residents
+Minneapolis, Minnesota
+8,465
+Boulder, Colorado
+5,314
+Albuquerque, New Mexico
+4,355
+San Francisco, California
+19.429
+In the table, the city with the lowest number of residents who
+often biked to work in 2016 is
+AIN

@@ -1,0 +1,4 @@
+14
+Mark for Review
+One of the factors of 223 + 4422 + 234r is I + b. where b is a positive constant. What is the
+smallest possible value of b?

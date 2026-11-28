@@ -1,0 +1,4 @@
+In isosceles triangle ABC, sides AB and AC are congruent. Point D divides side BC such
+that the length of BD is & of the length of BC. Point E lies ou side AB and point Flies on
+side AC such that when segments DE and DF are drawn. angle BED is congruent to
+angle CFD. If the length of BE is 14. what is the length of CF?

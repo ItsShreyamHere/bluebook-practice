@@ -1,0 +1,3 @@
+V (t) - 1,000 (;) *
+The function N gives the estimated number of bacteria in a growth medium t hours atter a study began. According to tne
+function, the number of bacteria is estimated to increase by 50% every hi minutes. What is the value of k?

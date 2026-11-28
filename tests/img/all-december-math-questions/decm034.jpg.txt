@@ -1,0 +1,2 @@
+What is the range of the data set shown'
+4, 4, 12, 25, 25

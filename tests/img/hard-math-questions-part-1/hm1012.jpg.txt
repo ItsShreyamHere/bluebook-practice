@@ -1,0 +1,3 @@
+Rectangles ABC'D and EFGH are similar. The length of each side of EFGH is 6 times the
+length of the corresponding side of ABCD. The area of ABC'D is 96 square units. What is
+the area. in square units. of EFGH?

@@ -1,0 +1,56 @@
+Precipitation
+event
+Meo
+7
+8
+15
+21
+Rainwater
+type
+Average DOC
+concentration (mg/L)
+Meo
+throughfall
+stemflow
+stemflow
+throughfall
+7.19
+98.70
+23.03
+3.82
+Average TDN
+concentration (mg/L)
+Meo
+0.55
+Meo
+3.22
+1.32
+0.3
+Meo
+[Meo] Which choice best describes the extent to which the student's conclusion is
+supported by data from the table?
+A The average concentrations of DOC are higher in the stemflow samples and
+throughfall samples than those reported for the regular samples, while the
+average concentrations of TDN are slightly lower than those reported for the
+regular samples, which weakly supports the conclusion.
+To investigate how the chemical composition of rainwater is affected by trees, a student
+consulted data collected during different precipitation events at sites in a deciduous forest
+in the northeastern United States. [ Meo] The student considered three types of rainwater
+samples: regular (falling directly into a container), throughfall (passing through the tree
+canopy), and stemflow (flowing down tree branches and trunks). [ Meo ] Noting that
+regular samples had average concentrations of 0.90 mg/L of dissolved organic carbon
+(DOC) and 0.19 mg/L of total dissolved nitrogen (TDN) across events, the student
+concluded that contact with trees alters the chemical composition of rainwater before it
+reaches the forest floor. [ Meo ]
+•B The degree of difference between the average concentrations of DOC and TDN in
+stemflow samples and throughfall samples and those reported for regular samples
+varies widely across precipitation events, which challenges the conclusion.
+The average concentrations of DOC and TDN in the stemflow samples are higher
+than those in the throughfall samples, which supports the conclusion for only one
+type of contact with trees.
+The average concentrations of DOC and TDN are higher in the stemflow samples
+and throughfall samples than those reported for regular samples, which strongly
+supports the conclusion.
+@DSATuz
+SOLVE ADAPTIVE TESTS ON OUR PLATFORM
+www.TopTierPrep.com

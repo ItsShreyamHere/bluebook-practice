@@ -1,0 +1,3 @@
+Lli used wax to make candles. The function f(x) - - 15x ÷ 60 approximates the weight, in
+ounces. of wax Eli had remaining after making x candles. Which statement is the best
+interpretation of the y-intercept of the graph of y f(x) in the xy-plane in this context?

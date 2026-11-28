@@ -1,0 +1,6 @@
+[ Meo ] How many solutions does the equation 17x = 17x have?
+A Zero
+B
+Exactly one
+C Exactly two
+Infinitely many

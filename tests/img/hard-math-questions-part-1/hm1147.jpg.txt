@@ -1,0 +1,10 @@
+f(x) = ax2 + 2x + c
+In the given quadratic function, a and c are constants. The graph of y = f(x) in the xy-plane
+is a parabola that opens upward and has a vertex at the point (h, k). where h and k are
+constants. If k < 0 and f(-5) = f(1). which of the following must be trie?
+I. c < 0
+Il. a ≥ 1
+1 only
+Il only
+1 and Il
+Neither 1 nor lI

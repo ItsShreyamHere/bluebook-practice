@@ -1,0 +1,13 @@
+Boxes of mugs
+4
+8
+12
+Boxes of cups
+16
+20
+[ Meo ] The line models the possible combinations of the number of boxes of cups, x.
+and the number of boxes of mugs, y, a company can purchase for a total price of 980
+dollars. What is the price, in dollars, per box of cups?
+A 10
+B : 20
+49

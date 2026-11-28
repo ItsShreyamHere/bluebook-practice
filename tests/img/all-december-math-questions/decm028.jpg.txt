@@ -1,0 +1,24 @@
+9C
+6C
+30
+→ *
+c1984226
+10
+20
+30
+40
+50
+The scatterplot has 6 data points.
+The data points are in an exponential pattern trending up from left to right.
+The data points have the following approximate coordinates:
+(0 comma 32.53)
+(10 comma 53.53)
+(20 comma 73.47)
+(30 comma 138.47)
+(40 comma 176.53)
+(50 comma 279.53)
+WIX: Cl
+WX: c1984220
+Which of the following equations 's the most appropriate exponertial model for the data shown in the scatterplot?
+y - 31(1.04) =
+У - 34(1.04)*

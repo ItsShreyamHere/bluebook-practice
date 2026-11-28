@@ -1,0 +1,3 @@
+= (k - 4a)(x - k)
+In the given equation, a and k are constants, where k > 4a. The sum of the solutions to the equation is
+3k + 37. What is the value of a?

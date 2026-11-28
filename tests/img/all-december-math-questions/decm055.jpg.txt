@@ -1,0 +1,2 @@
+Triangle ABC is similar to triangle XY Z. where A, B, and C correspond to X, Y, and Z. respectively. In triangle ABC, the
+length of AB is 130 and the length of BC is 650. In triangle XY Z, the length of Y Z is 70. What is the length of XY?

@@ -1,0 +1,4 @@
+122
+A Mark to - Review
+In the xy-plane, line h passes through the point (0, 0) and is perpendicular to the line represented by the equation
+- 3z + y - 20. If line h also passes through the point (18, t), what is the value of t?

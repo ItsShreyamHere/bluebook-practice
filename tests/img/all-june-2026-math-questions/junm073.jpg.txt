@@ -1,0 +1,26 @@
+[ Meo ] Two sets of blocks include both wood-finish and painted blocks. The
+tablesummarizes the types of blocks in each set.
+Set
+Meo
+Total
+Wood-finish blocks
+9
+Meo
+11
+Meo
+20
+Painted blocks
+8
+3
+11
+Meo
+Total
+17
+Meo
+14
+31
+Meo
+If one of these blocks is selected at random, what is the probability of selecting a wood-
+finish block that is in set A? (Express your answer as a decimal or fraction, not as a
+percent.)
+9/31

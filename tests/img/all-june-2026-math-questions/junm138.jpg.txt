@@ -1,0 +1,2 @@
+C The region where x > 0 and y < 0
+D The region where x < 0 and y > 0

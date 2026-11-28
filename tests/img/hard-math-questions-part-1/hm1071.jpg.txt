@@ -1,0 +1,4 @@
+F(x) - }(x - 273.15) + 32
+The function F gives the temperature, in degrees Fahrenheit, that corresponds to a
+temperature of x kelvins. If a temperature increased by 8.80 kelvins, by how much did the
+temperature increase. in degrees Fahrenheit?

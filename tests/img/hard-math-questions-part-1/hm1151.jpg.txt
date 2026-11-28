@@ -1,0 +1,8 @@
+13
+Mark for Review
+In a set of four consecutive odd integers, where the integers are ordered
+from least to greatest, the first integer is represented by x. The product
+of 28 and the third odd integer in the set is at most the value of 50 less
+than the sum of the first and fourth odd integers in the set. What is the
+greatest possible value of x?
+Enter vour answer te.g. 3.506, -5.506. 2/3. -2131

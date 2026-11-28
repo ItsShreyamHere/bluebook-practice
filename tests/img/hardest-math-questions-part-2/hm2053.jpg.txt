@@ -1,0 +1,9 @@
+The function j is defined by j(x) = 10g., and the function k is defined by k(x) = 27*,
+where p is a positive constant. What is the value of k(9)?
+A. b
+B. 3
+95
+C. 13
+85
+D.
+'2

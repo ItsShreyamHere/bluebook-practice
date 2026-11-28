@@ -1,0 +1,21 @@
+У
+110
+100
+90
+80
+70
+60
+50
+10
+30
+20-
+10 -
+2
+8
+10
+[ Meo ] The scatterplot shows the relationship between two variables, & and y. with 9
+data points. A line of best fit for the data is also shown. For how many of the 9 data
+points is the actual y-value greater than the y-value predicted by the line of best fit?
+A. 8
+B: 7
+5

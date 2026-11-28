@@ -1,0 +1,32 @@
+The table summarizes the distributon of age and assigned group for 105 participants in a
+study:
+Group A
+Group B
+Group C
+Total
+0-9 years
+10-19 years
+20 : years
+-
+5
+4
+26
+35
+19
+8
+8
+--
+35
+11
+-
+23
+-
+1
+35
+lotal
+35
+35
+35
+105
+One of these participants will be selected at random. What is the probability of selecting a
+participant trom group A. given that the participant is at least 10 years of ago?

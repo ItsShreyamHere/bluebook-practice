@@ -1,0 +1,9 @@
+1
+1
+R
+==+=+=+
+13
+A parallel electric circuit contains four resistors with resistances of p ohms, q
+ohms, s ohms, and 13 ohms. The given equation relates the resistance R, in
+ohms, of the circuit, to the resistances of the four individual resistors it contains.
+Which equation correctly expresses R in terms of p, q, and s?

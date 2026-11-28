@@ -1,0 +1,32 @@
+[ Meo ]
+Live north of
+Center St.
+Less than 45 years
+old
+13
+Meo
+At least 45 years
+old
+22
+Total
+35
+Meo
+Live south of Center
+St.
+17
+83
+Meo
+100
+Total
+30
+105
+135
+The table summarizes members of a local organization by age and whether they live
+north or south of Center St. If a member of the organization is selected at random, what
+is the probability that the selected member is at least 45 years old?
+C
+30
+135
+35
+135
+100

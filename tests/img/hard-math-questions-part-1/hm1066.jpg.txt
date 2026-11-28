@@ -1,0 +1,10 @@
+g(x)
+4
+20
+-8
+0
+10
+6
+The table shows three values of r and their corresponding values of g(x). where
+9(x) = 1) and f is a linear function. What is the y intercept of the graph of y = f(x) in
+the xy-plane?

@@ -1,0 +1,9 @@
+[Meo ] The exponential function g is defined by g(x) = ab*, where a and b are positive
+constants. If g(c) = m and the value of g(c + 1) is 75% more than the value of m,
+where c and m are constants, what is the value of b?
+A 0.25
+B
+0.75
+1.75
+D
+3.5

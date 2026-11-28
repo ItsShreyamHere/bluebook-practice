@@ -1,0 +1,18 @@
+[ Meo ]
+y = 30x + 6
+Which table gives three values of r and their corresponding values of y for the given
+equation?
+0
+Meo
+2
+4
+Meo
+30
+60
+120
+Meo
+Meo
+2
+У
+6
+66

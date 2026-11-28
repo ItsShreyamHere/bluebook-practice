@@ -1,0 +1,4 @@
+Point F lies on a unit circle in the xy-plane and has coordinates (1, 0). Point G is the center
+of the circle and has coordinates (0, 0). Point H also lies on the circle and has coordinates
+(-1, y). where y is a constant. Which of the following could be the positive measure of angle
+FGH, in radians?

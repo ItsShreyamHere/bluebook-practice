@@ -1,0 +1,4 @@
+[ Meo ]
+y ≥ x + 6
+y ≤ - 3x - 6
+Which point (x, y) is a solution to the given system of inequalities in the xy-plane?

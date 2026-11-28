@@ -156,7 +156,7 @@ const show=id=>{document.querySelectorAll('.view').forEach(v=>v.style.display='n
 const K=()=>S.mi+'-'+S.qi;
 const mod=()=>S.test.modules[S.mi], Q=()=>mod().questions[S.qi];
 const isMath=()=>mod().section==='math';
-const save=()=>{const {answers,flags,elim,hl,mi,qi,left,phase,notesOpen}=S;localStorage.setItem('bb:'+S.test.id,JSON.stringify({answers,flags,elim,hl,mi,qi,left,phase,notesOpen}))};
+const save=()=>{const {answers,flags,elim,hl,mi,qi,left,phase,notesOpen,qt}=S;localStorage.setItem('bb:'+S.test.id,JSON.stringify({answers,flags,elim,hl,mi,qi,left,phase,notesOpen,qt}))};
 
 /* ---------- home ---------- */
 let CAT=null;
@@ -219,7 +219,7 @@ function catBtn(name,ids,sec){
 
 function start(test,fresh){
   test.id=test.id||test.title;
-  S={test,mi:0,qi:0,answers:{},flags:{},elim:{},hl:{},left:test.modules.map(m=>m.minutes*60),phase:'q',abc:false};
+  S={test,mi:0,qi:0,answers:{},flags:{},elim:{},hl:{},left:test.modules.map(m=>m.minutes*60),qt:{},phase:'q',abc:false};
   const sv=localStorage.getItem('bb:'+test.id);
   if(!fresh&&sv&&confirm('Resume your saved progress on "'+test.title+'"?\n(Cancel starts over)'))Object.assign(S,JSON.parse(sv));
   show('#test');render();
@@ -227,11 +227,14 @@ function start(test,fresh){
 }
 function tick(){
   if(!S||S.phase!=='q'||S.paused)return;
+  if(!timed()){S.qt[K()]=(S.qt[K()]||0)+1;paintTimer();if(S.qt[K()]%10===0)save();return}
   S.left[S.mi]--;paintTimer();
   if(S.left[S.mi]<=0){S.left[S.mi]=0;alert('Time is up for this module.');endModule()}
   if(S.left[S.mi]%10===0)save();
 }
-function paintTimer(){const t=Math.max(0,S.left[S.mi]);$('#timer').textContent=String(Math.floor(t/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0')}
+const fmt=t=>String(Math.floor(t/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0');
+const timed=()=>S.test.group==='Real exam recalls'; // full tests count down; everything else counts up per question
+function paintTimer(){const t=timed()?Math.max(0,S.left[S.mi]):(S.qt[K()]||0);$('#timer').textContent=String(Math.floor(t/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0')}
 const setPause=v=>{S.paused=v;$('#pause').style.display=v?'flex':'none'};
 $('#pausebtn').onclick=()=>setPause(true);$('#resume').onclick=()=>setPause(false);
 $('#hidetimer').onclick=e=>{const t=$('#timer');const h=t.style.visibility==='hidden';t.style.visibility=h?'visible':'hidden';e.target.textContent=h?'Hide':'Show'};
@@ -255,9 +258,12 @@ function render(){
   }else{
     const el=S.elim[k]||[];
     choices=q.choices.map((c,i)=>`<div class="choice ${S.answers[k]===i?'sel':''} ${el.includes(i)?'out':''}" data-i="${i}">
-      <span class="ltr">${'ABCD'[i]}</span><span class="txt">${c}</span><button class="x" data-x="${i}" title="Cross out">&#10005;</button></div>`).join('');
+      <span class="ltr">${'ABCD'[i]}</span><span class="txt">${q.cimg&&q.cimg[i]?`<img src="tests/${esc(q.cimg[i])}" style="max-width:100%;max-height:96px">`:c}</span><button class="x" data-x="${i}" title="Cross out">&#10005;</button></div>`).join('');
   }
-  if(q.passage){
+  const figL=!q.passage&&q.img&&q.prompt;
+  if(figL){
+    main.innerHTML=`<div class="pane left"><div class="qbar" style="margin-bottom:18px"><span class="qnum">${S.qi+1}</span></div><img src="tests/${esc(q.img)}" style="width:100%"></div><div class="divider" data-d="l"></div>${notesHTML()}<div class="pane">${qbar.replace('<span class="qnum">'+(S.qi+1)+'</span>','')}<div class="hz" data-z="p">${q.prompt}</div>${choices}</div>`;
+  }else if(q.passage){
     main.innerHTML=`<div class="pane left"><div class="hz" data-z="s">${q.passage}</div></div><div class="divider" data-d="l"></div>${notesHTML()}<div class="pane">${qbar}${prompt}${choices}</div>`;
   }else{
     main.innerHTML=`<div class="pane left"><div class="qbar" style="margin-bottom:18px"><span class="qnum">${S.qi+1}</span></div>${prompt}</div><div class="divider" data-d="l"></div>${notesHTML()}<div class="pane">${qbar.replace('<span class="qnum">'+(S.qi+1)+'</span>','')}${choices}</div>`;
@@ -331,8 +337,8 @@ function results(){
     const rows=m.questions.map((q,qi)=>{const a=S.answers[mi+'-'+qi],nk=q.answer===null||q.answer===undefined||(Array.isArray(q.answer)&&!q.answer.length),ok=!nk&&correct(q,a);if(ok)c++;if(!nk)keyed++;
       const show=v=>v===undefined||v===''?'&mdash;':(q.type==='spr'?esc(v):'ABCD'[v]);
       const corr=nk?'&mdash;':(q.type==='spr'?[].concat(q.answer).join(' or '):'ABCD'[q.answer]);
-      return `<tr><td>${qi+1}</td><td class="${nk?'':ok?'ok':'bad'}">${nk?'No key':ok?'Correct':'Wrong'}</td><td>${show(a)}</td><td>${corr}</td><td>${q.explanation||''}</td></tr>`}).join('');
-    return `<h3>${esc(m.name)}: ${keyed?c+' / '+keyed+' scored':'no answer key'}</h3><table class="res"><tr><th>#</th><th></th><th>You</th><th>Answer</th><th>Explanation</th></tr>${rows}</table>`}).join('');
+      return `<tr><td>${qi+1}</td><td class="${nk?'':ok?'ok':'bad'}">${nk?'No key':ok?'Correct':'Wrong'}</td><td>${show(a)}</td><td>${corr}</td>${timed()?'':`<td>${fmt(S.qt[mi+'-'+qi]||0)}</td>`}<td>${q.explanation||''}</td></tr>`}).join('');
+    return `<h3>${esc(m.name)}: ${keyed?c+' / '+keyed+' scored':'no answer key'}</h3><table class="res"><tr><th>#</th><th></th><th>You</th><th>Answer</th>${timed()?'':'<th>Time</th>'}<th>Explanation</th></tr>${rows}</table>`}).join('');
   show('#home');
   $('#home').innerHTML=`<h1>${esc(S.test.title)}: results</h1>${body}<p><button class="pill" onclick="location.reload()">Back to tests</button> <button class="pill ghost" onclick="localStorage.removeItem('bb:'+S.test.id);start(S.test)">Retake</button></p>`;
   if(window.renderMathInElement)renderMathInElement($('#home'),{delimiters:[{left:'$',right:'$',display:false}],throwOnError:false});

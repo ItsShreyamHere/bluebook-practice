@@ -1,0 +1,18 @@
+[ Meo ]
+Meo
+0
+1
+2
+Meo
+Meo
+-4
+Meo
+2
+8
+Meo
+The table shows values of x and their corresponding values of y for three points on line
+j in the xy-plane. Line k also lies in the xy-plane and is defined by the equation y = 5x
+• At what point (x, y) do lines j and k intersect?
+4.20)
+4.
+в (4, -10)

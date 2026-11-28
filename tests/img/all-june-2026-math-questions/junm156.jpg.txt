@@ -1,0 +1,5 @@
+[ Meo ] As the size of a firework's shell increases, the height above the ground when the
+firework bursts increases. For a firework to burst 858 feet above the ground, a
+firework's shell in the shape of a sphere with a volume of 282.40 cubic inches could be
+used. To the nearest whole number, what is the volume of this firework's shell in cubic
+centimeters? (1 inch = 2.54 centimeters)

@@ -1,0 +1,2 @@
+Line s is defined by x - 4y - 24. Line t is perpendicular to line s in the xy-plane and
+passes through the points (k, 0) and (60, - k). What is the value of k?

@@ -1,0 +1,4 @@
+[ Meo ] The function P(x) = 685(1.128)* models the number of gray seal pups each
+year from 1967 through 1997 on Sable Island, Nova Scotia, where x is the number of
+years after 1967. Which of the following is the best interpretation of \" P (16) is
+approximately equal to 4, 706)" in this context?

@@ -1,0 +1,4 @@
+The function f(n) 7(20.11) • gives each term of a sequence as a function
+of the term's position. n. in the sequence. where n is a whole number. The
+value of the term in position 14 is p% more than the value of the term in
+position 10. What is the value of p

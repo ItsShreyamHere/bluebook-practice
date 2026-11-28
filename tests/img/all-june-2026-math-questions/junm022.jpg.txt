@@ -1,0 +1,1 @@
+[ Meo ] The function g is defined by g(x) = V7x + 4. What is the value of g(3)?

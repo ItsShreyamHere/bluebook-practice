@@ -1,0 +1,7 @@
+13
+Mark for Review
+f(r)
+- (r a)(r
+b)
+The unction fis defined by the giten expation. Where a and bare Integer constants If
+f (17) > 0. f(20) < 0. and f(23) > 0. what is one possible value of a i b?

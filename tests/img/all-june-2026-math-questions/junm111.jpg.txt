@@ -1,0 +1,2 @@
+[Meo I In the zy-plane, the graph of y = 2(2 - 2)(x + 5)(x - c), where c is a
+constant, has a y-intercept of (0, 40). What is the value of c?

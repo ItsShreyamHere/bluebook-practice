@@ -1,0 +1,15 @@
+13
+alus
+COll
+JOIN VON ILEONAN OMANINCL
+COMTUL
+Mark for Review
+f(x) = - 0.0038400x2 + 15.236x - 15, 103
+The model shown gives the predicted average Arctic sea ice area f(x),
+in millions of square kilometers, for September of each year x, where x
+represents a year and 1979 < x < 2012. Based on the model, what is
+the positive difference, in millions of square kilometers, between the
+predicted average Arctic sea ice area for September of the year 1991
+and the predicted average Arctic sea ice area for September of the year
+1992? (Round your answer to the nearest thousandth.)
+Enter poar anster fe.g.. 5.566. -5.560. 2 3.-2/3)

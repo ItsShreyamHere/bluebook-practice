@@ -1,0 +1,7 @@
+[ Meo ]
+f (x) = x — a)(x - b)
+The function f is defined by the given equation, where a and b are integer constants. If
+f(25) > 0, f(28) < 0, and f(31) > 0, what is one possible value of a + b?
+55
+56
+57

@@ -1,0 +1,6 @@
+Cylinder A
+Note: Figure not drawn to scale.
+Cylinder B
+[ Meo ] Cylinder A is similar to cylinder B. The volume of cylinder A is 5.13 cubic units
+and the volume of cylinder B is 1.52 cubic units. The surface area of cylinder A is
+16.47 square units. What is the surface area, in square units, of cylinder B?

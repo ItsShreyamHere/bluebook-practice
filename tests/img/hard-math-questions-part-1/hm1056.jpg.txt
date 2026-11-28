@@ -1,0 +1,2 @@
+The function f is defined by f(x) = 44(0.21)". For any positive integer n, the
+value of f(n) is p% less than the value of f(n - 1). What is the value of p?

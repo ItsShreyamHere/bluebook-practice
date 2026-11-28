@@ -1,0 +1,2 @@
+[ Meo 1 A linear function g is defined by g(x) = ax + b, where a and b are constants. If
+9(-2) = -7 and g(1) = 5, what is the value of a?

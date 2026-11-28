@@ -1,0 +1,12 @@
+In 2004, the Us state of North Dakota enacted rate stability
+regulations (RSRs), constraining insurance companies
+latitude to raise premiums (the periodic fees policyholders pay
+to maintain insurance policies) after policies are in effect.
+RSRs are effective at protecting existing policyholders from
+price volatility, but Naoki Aizawa and Ami Ko note that since
+dynamic pricing of premiums is an important risk-mitigation
+tool for insurers, RSRs may lead some insurers to scale back
+or entirely cease selling new policies in the affected market,
+thereby reducing the competitive pressure that typically
+restrains premium prices for new policies. Thus, North
+Dakota's RSRs may _

@@ -1,0 +1,6 @@
+[Meo 1 An entomologist is studying the growth rate of various insect species in a
+controlled environment. For one particular species being studied in the controlled
+environment, an exponential model predicts that a population with an initial
+measurement of 8 organisms will increase by 160% every 22 days. Which equation
+represents this model, where y is the predicted number of organisms in the population
+x days since the initial measurement?

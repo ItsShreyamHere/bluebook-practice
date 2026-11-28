@@ -1,0 +1,2 @@
+The function f(c) = 40,000(2) gives the number of bacteria in a population t minutes after an initial observation. How
+much time, in minutes, does it take for the number of bacteria in the population to doubie?

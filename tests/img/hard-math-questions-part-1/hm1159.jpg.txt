@@ -1,0 +1,5 @@
+———
+A line intersects two parallel lines, forming four acute angles and four obtuse angles. The
+measure of one of these eight angles is (7x - 250)°. The sum of the measures of four of
+the eight angles is k°. Which of the following could NOT be equivalent to k, for all values of
+x?

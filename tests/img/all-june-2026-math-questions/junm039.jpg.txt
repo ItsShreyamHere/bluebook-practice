@@ -1,0 +1,9 @@
+[ Meo ] Cylinder A and cylinder B are each right circular cylinders with a radius of 4
+inches. The height of cylinder A is half the height of cylinder B, and the total surface
+area of cylinder A is 128 square inches. If the cylinders are glued together along a
+circular base, what is the height, in inches, of the resulting cylinder?
+8
+B
+12
+24
+36

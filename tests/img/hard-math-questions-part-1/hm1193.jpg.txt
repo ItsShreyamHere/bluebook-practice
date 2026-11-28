@@ -1,0 +1,4 @@
+-
+A gallery had r artifacts in a collection. When more artifacts were added to the collection.
+the number of artitacts increased by 149%. What is the resulting number of artifacts in the
+collection in terms of x'?

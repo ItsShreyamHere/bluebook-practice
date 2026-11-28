@@ -1,0 +1,4 @@
+[Meo I A parabola in the xy-plane has a vertex of (1, 35). The equation y = - ax? +
+bx + c represents this parabola, where a, b, and c are positive integer constants. What
+is the greatest possible value of b?
+68

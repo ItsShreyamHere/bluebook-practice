@@ -1,0 +1,8 @@
+76
+Nore: Figure not drawn to scale.
+Angle upper U is a right angle.
+The measure of angle upper V is 25*.
+The length of side upper U upper V is 76.
+Note: Figure not drawn to scale.
+Triangle TUV is dilated by a scale factor of , to obtain triangle T'U'V' (not shown). where I' corresponds to I' and U
+corresponds to U'. What is the measure, in degrees, of angle V'?

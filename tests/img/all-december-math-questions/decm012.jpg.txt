@@ -1,0 +1,24 @@
+Module 1
+Hide
+For the first curve:
+Moving from left to right:
+The curve passes from quadrant 3 to quadrant 4.
+The curve trends down gradually to the point (1 comma negative 1).
+The curve then trends down sharply.
+As x increases, the curve approaches the line x equals 2.
+As x decreases, the curve approaches the line y equals 0.
+For the second curve:
+Moving from left to right:
+The curve is in quadrant 1.
+The curve trends down sharply to the point (3 comma 1).
+The curve then trends down gradually.
+As x increases, the curve approaches the line y equals O.
+As x decreases, the curve approaches the line x equals 2.
+The 2 curves pass through the following points:
+(negative 4 comma negative one sixth)
+(0 comma negative one half)
+(1 comma negative 1)
+(3 comma 1)
+(8 comma one sixth)
+184229
+19184)

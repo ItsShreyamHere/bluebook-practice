@@ -1,0 +1,10 @@
+M
+R
+Note: Figure not drawn to scale.
+[Meo ] In the figure, LQ intersects MP at point R, and LM is parallel to PQ. The
+lengths of MR, LR, and RP are 9, 10, and 11, respectively. What is the length of LQ?
+110
+9
+200
+11
+191

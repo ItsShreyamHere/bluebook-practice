@@ -1,0 +1,10 @@
+[ Meo ]
+2x2 - xVK + 23 + yVt - 12 = 0
+The given equation, where k and t are positive constants, defines a circle in the xy-
+plane. The radius of this circle is J57. Which expression represents the value of t?
+A
+180 - k
+B
+k - 720
+720 - k
+816 - k

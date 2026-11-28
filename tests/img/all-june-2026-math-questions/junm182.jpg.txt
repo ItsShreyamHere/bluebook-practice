@@ -1,0 +1,7 @@
+[Meo I In the xy-plane, which of the following does NOT contain any points (2, y) that
+are solutions to 4x + 3у > 15?
+A The region where x > 0 and y > 0
+The region where x < 0 and y < 0
+D
+The region where x > 0 and y < 0
+The region where x < 0 and y > 0

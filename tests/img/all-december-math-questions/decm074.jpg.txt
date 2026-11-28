@@ -1,0 +1,18 @@
+C• 10 20 30 40 50 00 70 80 90
+The scatterplot has 8 data points.
+The data points are in a quadratic patter opening downward.
+The data points have she following approximate coordinates:
+(9 comma 23)
+(21 comma 27)
+(29 comma 30)
+(41 comma 34)
+(49 comma 35)
+(61 comma 32)
+(71 comma 30)
+(81 comma 28)
+Which of the following equations is the most appropriate quadratic model for the data shown?
+= 0.007(E 50)* • 34
+H - - 0.007(г - 34)* + 30
+WX: c1984220
+c19842
+c1984

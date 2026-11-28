@@ -1,0 +1,5 @@
+[ Meo ] Data set A consists of 10 positive integers less than 60. The list gives 9 of the
+integers from data set A.
+40, 43, 42, 40, 36, 37, 39, 44, 39
+The mean of these 9 integers is 40. If the mean of data set A is an integer that is greater
+than 40, what is the value of the largest integer from data set A?

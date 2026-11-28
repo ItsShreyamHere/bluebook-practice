@@ -1,0 +1,8 @@
+The floor of a business office has an area of 1, 575 square meters. An architect
+creates a scale model of the floor of the business office, where the length of each
+side of the model is
+1
+15
+times the length of the corresponding side of the actual
+floor of the business office. What is the area, in square meters, of the scale
+model?

@@ -1,0 +1,4 @@
+Which of the following is a factor of the expression 2x2 + (18r + 5)x + 45r,
+where r is a nonzero constant?
+I. x + 9r
+II. 2x + 5r

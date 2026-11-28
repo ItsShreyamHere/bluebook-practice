@@ -1,0 +1,15 @@
+2
+-6
+4
+-2
+Ol
+2 4 6
+The line segment slants gradually up from left to right.
+The line segment begins at the point (negative 7 comma 4).
+The line segment ends at the point (5 comma 7).
+The line segment shown in the xy-plane represents side JK of isosceles triangle JK L, where side JL is congruent to side
+KL. The perimeter of this triangle is 13/ 17 units. What is the length, in units, of side JL of this triangle?
+V 17
+®
+3V17
+5V17

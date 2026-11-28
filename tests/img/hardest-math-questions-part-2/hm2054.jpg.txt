@@ -1,0 +1,8 @@
+f(x) = 2x + 3
+g(x) = 7x - 2
+h (x) - 5x + 6
+The functions f, g, and h are defined as shown. If f(x) • g(x) - h(x) = ax? + bx + c,
+where a, b, and c are constants, what is the value of b?
+A. -5
+B. 12
+C. 20

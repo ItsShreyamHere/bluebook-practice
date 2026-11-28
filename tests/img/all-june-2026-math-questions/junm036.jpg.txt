@@ -1,0 +1,18 @@
+[ Meo ]
+-6
+-3
+n + 142
+n + 71
+0
+n
+Meo
+The table shows three values of x and their corresponding values of y, where n is a
+constant, for the linear relationship between x and y. What is the slope of the line that
+represents this relationship in the xy-plane?
+-
+71
+3
+3
+71
+n+ 71
+3

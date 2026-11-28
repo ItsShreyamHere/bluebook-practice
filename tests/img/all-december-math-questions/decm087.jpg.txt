@@ -1,0 +1,25 @@
+10
+11
+12
+13
+Number of
+eggs
+9
+10
+11
+12
+13
+Number of
+eggs
+9
+10
+11
+Frequency
+2
+12
+-
+2
+Frequency
+0
+5
+20

@@ -1,0 +1,14 @@
+[ Meo ] During a trip, a car traveled a total of 450 miles on city roads and highways and
+used a total of 15 gallons of gas. The car traveled an average of 29 miles per gallon of
+gas on city roads and 35 miles per gallon of gas on highways. Which system of
+equations represents this situation, where c is the number of miles the car traveled on
+city roads and h is the number of miles the car traveled on highways?
+D
+c + h = 15
+₫ + = 450
+c + h = 15
+29c + 35h = 450
+c + h = 450
+₫ + % = 15
+c + h = 450
+29c + 35h = 15

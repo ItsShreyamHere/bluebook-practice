@@ -1,0 +1,3 @@
+= ґ_=_!
+The function g is defned by the given equation, where a and b are constants. In the xy-plane, the graph of y = y(2) passes
+through the point (0.43), and g( - 43) = 0. What is the value of b?

@@ -1,0 +1,2 @@
+[ Meo | Triangle FGH is similar to triangle JK L, where angle F corresponds to angle
+J and angles G and K' are right angles. If sin(F) = 319, what is the value of sin (J)?

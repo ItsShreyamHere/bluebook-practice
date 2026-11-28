@@ -1,0 +1,4 @@
+8
+" Mark tor -iev ew
+A right cireular cylinder has a volume of 35, 152m cubie inenes. The neight of the cylinder is 2 times its radius. What is the
+radius in inches, of the cy inder?

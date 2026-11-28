@@ -1,0 +1,3 @@
+A right square pyramid has a total surface area of 36, 864 square inches, and
+the combined surface area of the four lateral faces of this pyramid is 20, 480
+square inches. What is the height, in inches, of this pyramid?

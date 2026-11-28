@@ -1,0 +1,8 @@
+6 48
+-3 39
+3
+21
+6
+12
+The table shows four values of x and their corresponding values of y. There is a linear relationship between x and y. Which of
+the following equations represents this relationship?
