@@ -114,6 +114,7 @@ footer{border-top:1px solid #e7c9cd;background:#fff4f5}
 .npanel{background:#f6efef}.ncard{border-color:#7a0a1c}
 .modal{border-radius:16px;box-shadow:0 20px 60px #0004}
 #calc .bar{background:#7a0a1c}
+.fig{display:block;max-width:100%;height:auto;margin:0 auto}
 </style>
 </head>
 <body>
@@ -261,8 +262,11 @@ function render(){
       <span class="ltr">${'ABCD'[i]}</span><span class="txt">${q.cimg&&q.cimg[i]?`<img src="tests/${esc(q.cimg[i])}" style="max-width:100%;max-height:96px">`:c}</span><button class="x" data-x="${i}" title="Cross out">&#10005;</button></div>`).join('');
   }
   const figL=!q.passage&&q.img&&q.prompt;
-  if(figL){
-    main.innerHTML=`<div class="pane left"><div class="qbar" style="margin-bottom:18px"><span class="qnum">${S.qi+1}</span></div><img src="tests/${esc(q.img)}" style="width:100%"></div><div class="divider" data-d="l"></div>${notesHTML()}<div class="pane">${qbar.replace('<span class="qnum">'+(S.qi+1)+'</span>','')}<div class="hz" data-z="p">${q.prompt}</div>${choices}</div>`;
+  const figImg=q.img&&q.prompt?`<img class="fig" src="tests/${esc(q.img)}">`:'';
+  if(q.img&&q.prompt&&!isMath()){
+    main.innerHTML=`<div class="pane left"><div class="qbar" style="margin-bottom:14px"><span class="qnum">${S.qi+1}</span></div>${figImg}${q.passage?`<div class="hz" data-z="s" style="margin-top:14px">${q.passage}</div>`:''}</div><div class="divider" data-d="l"></div>${notesHTML()}<div class="pane">${qbar.replace('<span class="qnum">'+(S.qi+1)+'</span>','')}<div class="hz" data-z="p">${q.prompt}</div>${choices}</div>`;
+  }else if(figL){
+    main.innerHTML=`<div class="pane left"><div class="qbar" style="margin-bottom:14px"><span class="qnum">${S.qi+1}</span></div>${figImg}<div class="hz" data-z="p" style="margin-top:14px">${q.prompt}</div></div><div class="divider" data-d="l"></div>${notesHTML()}<div class="pane">${qbar.replace('<span class="qnum">'+(S.qi+1)+'</span>','')}${choices}</div>`;
   }else if(q.passage){
     main.innerHTML=`<div class="pane left"><div class="hz" data-z="s">${q.passage}</div></div><div class="divider" data-d="l"></div>${notesHTML()}<div class="pane">${qbar}${prompt}${choices}</div>`;
   }else{
