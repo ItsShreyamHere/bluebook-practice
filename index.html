@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bluebook Practice</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+<style>
+:root{--blue:#1a5fb4;--ink:#1b1b1b;--line:#444;--soft:#f1f3f5}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;color:var(--ink);background:#fff;height:100vh;display:flex;flex-direction:column}
+button{font:inherit;cursor:pointer}
+.pill{border:1.5px solid var(--blue);background:var(--blue);color:#fff;border-radius:999px;padding:7px 20px;font-weight:600}
+.pill.ghost{background:#fff;color:var(--blue)}
+.pill:disabled{opacity:.35;cursor:default}
+/* home */
+#home{max-width:720px;margin:48px auto;padding:0 20px;overflow:auto}
+#home h1{margin:0 0 4px}
+.card{border:1px solid #cfd4da;border-radius:10px;padding:14px 18px;margin:10px 0;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.muted{color:#666;font-size:14px}
+/* test chrome */
+header,footer{display:flex;align-items:center;justify-content:space-between;padding:10px 22px;flex:none}
+header{border-bottom:3px dashed var(--line);background:#dde8f5}
+footer{border-top:3px dashed var(--line)}
+.hd-l{min-width:260px}.hd-l b{display:block}
+.link{background:none;border:0;padding:0;color:var(--ink);font-size:13px;text-decoration:underline}
+#timer{font-size:20px;font-weight:600;text-align:center}
+.tools{display:flex;gap:18px;min-width:260px;justify-content:flex-end}
+.tool{background:none;border:0;display:flex;flex-direction:column;align-items:center;font-size:12px;gap:2px;color:#222}
+.tool svg{width:22px;height:22px}
+main{flex:1;display:grid;grid-template-columns:var(--lw,1fr) 8px minmax(0,1fr);grid-template-rows:minmax(0,1fr);min-height:0;overflow:hidden}
+main.hasnotes{grid-template-columns:var(--lw,1fr) 8px var(--nw,260px) 8px minmax(0,1fr)}
+.npanel{background:#f0f0f0;padding:12px;overflow:auto;font-family:-apple-system,'Segoe UI',sans-serif;font-size:14px}
+.nhead{display:flex;justify-content:flex-start;margin-bottom:12px}.nhead button{border:1px solid #ccc;background:#fff;border-radius:8px;width:36px;height:36px;font-size:18px}
+.ncard{background:#fff;border:1.5px solid #222;border-radius:8px;margin-bottom:12px;overflow:hidden}
+.ncard .nq{display:flex;align-items:center;gap:8px;background:#dbe9fa;padding:8px 10px;font-weight:600;cursor:pointer}
+.ncard .nq .t{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ncard .nq button{background:none;border:0;font-size:18px}
+.ncard textarea{display:block;width:100%;min-height:56px;border:0;padding:10px;font:inherit;resize:vertical;outline:none}
+.ncard.flash{box-shadow:0 0 0 3px #1a5fb4}
+.hl.n{background:#d6e8fb}
+.ncard .nq.y{background:#ffe27a}.ncard .nq.b{background:#a9d4ff}.ncard .nq.p{background:#ffb8d9}.ncard .nq.u{background:#e4e4e4}.ncard .nq.n{background:#dbe9fa}
+.divider{background:#d0d0d0;cursor:col-resize}.divider:hover,.divider.drag{background:var(--blue)}
+aside.note,div.note{padding:18px;border-left:2px solid #d0d0d0;font-family:-apple-system,sans-serif;font-size:14px;overflow:auto;background:#fafafa}
+aside.note textarea{width:100%;height:140px;font:inherit;margin:8px 0}aside.note blockquote{margin:8px 0;padding-left:10px;border-left:3px solid #ccc}
+#pause{position:fixed;inset:0;background:#fff;z-index:70;display:none;flex-direction:column;align-items:center;justify-content:center;gap:14px;font-family:sans-serif}
+.hl[data-note]::after{content:'\270E';font-size:12px;color:#b3261e;margin-left:2px}
+main.single{grid-template-columns:1fr}
+.pane{padding:26px 36px;overflow:auto;font-family:Georgia,"Times New Roman",serif;font-size:17px;line-height:1.65}
+
+.pane img{max-width:100%}
+.pane table{border-collapse:collapse;margin:10px 0}.pane td,.pane th{border:1px solid #333;padding:4px 10px}
+.qbar{position:sticky;top:-26px;z-index:2;display:flex;align-items:center;gap:14px;background:var(--soft);margin:-26px -36px 18px;padding:7px 36px;font-family:-apple-system,"Segoe UI",sans-serif;font-size:14px}
+.qnum{background:#1b1b1b;color:#fff;padding:3px 11px;font-weight:700}
+.qbar .sp{flex:1}.qbar button{white-space:nowrap}
+.flag{background:none;border:0;display:flex;gap:5px;align-items:center;color:#333}
+.flag.on{color:#b3261e;font-weight:600}
+.abc{border:1px solid #333;background:#fff;border-radius:4px;font-size:12px;padding:1px 6px;text-decoration:line-through}
+.abc.on{background:#1b1b1b;color:#fff}
+.choice{display:flex;align-items:center;gap:12px;border:1.5px solid #666;border-radius:10px;margin:10px 0;padding:10px 12px;cursor:pointer;font-family:-apple-system,"Segoe UI",sans-serif;font-size:16px}
+.choice:hover{border-color:#000}
+.choice .ltr{flex:none;width:26px;height:26px;border:1.5px solid #222;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:600}
+.choice.sel{border:2.5px solid var(--blue);background:#e8f0fb;padding:9px 11px}
+.choice.sel .ltr{background:var(--blue);border-color:var(--blue);color:#fff}
+.choice.out .txt{text-decoration:line-through;color:#888}
+.choice.out{border-color:#bbb}.choice.out .ltr{border-color:#bbb;color:#888}
+.choice .x{margin-left:auto;border:1px solid #333;border-radius:50%;width:22px;height:22px;background:#fff;font-size:12px;line-height:1;display:none}
+main.abcmode .choice .x{display:block}
+.spr input{font-size:20px;padding:10px 14px;border:2px solid #666;border-radius:8px;width:220px}
+.hl.y{background:#ffe27a}.hl.b{background:#a9d4ff}.hl.p{background:#ffb8d9}.hl.u{text-decoration:underline;text-decoration-thickness:2px}
+.hl[data-note]{border-bottom:2px dotted #b3261e}
+/* popups */
+#bar{position:absolute;z-index:50;background:#fff;border:1px solid #333;border-radius:8px;padding:6px 8px;box-shadow:0 4px 14px #0003;display:none;font-family:-apple-system,sans-serif;font-size:13px}
+#bar .row{display:flex;gap:6px;align-items:center}
+.sw{width:22px;height:22px;border-radius:50%;border:1.5px solid #333;padding:0}
+.sw.u{background:#fff;font-weight:700;text-decoration:underline;border-radius:4px;width:auto;padding:0 6px}
+#bar textarea{width:230px;height:60px;margin-top:6px;display:block;font:inherit}
+.modal-bg{position:fixed;inset:0;background:#0006;display:none;place-items:center;z-index:60}
+.modal{background:#fff;border-radius:12px;padding:22px 26px;max-width:640px;width:92%;max-height:86vh;overflow:auto}
+.modal h2{margin-top:0}
+.grid{display:grid;grid-template-columns:repeat(9,1fr);gap:10px;margin:16px 0}
+.g{height:42px;border:1.5px dashed var(--blue);background:#fff;color:var(--blue);font-weight:700;border-radius:4px;position:relative}
+.g.ans{border-style:solid;background:var(--blue);color:#fff}
+.g.cur{outline:3px solid #1b1b1b;outline-offset:2px}
+.g.fl::after{content:"\2691";position:absolute;top:-8px;right:-4px;color:#b3261e;font-size:15px}
+#calc{position:fixed;right:24px;top:90px;width:460px;height:520px;background:#fff;border:2px solid #333;border-radius:8px;display:none;flex-direction:column;z-index:40;box-shadow:0 6px 20px #0004}
+#calc .bar{background:#1b1b1b;color:#fff;padding:6px 10px;cursor:move;display:flex;justify-content:space-between;font-size:13px}
+#calc iframe{flex:1;border:0}
+.res{width:100%;border-collapse:collapse;font-size:14px}.res td,.res th{border-bottom:1px solid #ddd;padding:6px 8px;text-align:left;vertical-align:top}
+.ok{color:#1a7f37;font-weight:700}.bad{color:#b3261e;font-weight:700}
+.view{display:none}
+</style>
+</head>
+<body>
+
+<div id="home" class="view">
+  <h1>Bluebook Practice</h1>
+  <p class="muted">Practice tests built from your own PDFs. Highlights, notes, flags and answers are saved in this browser.</p>
+  <h3>Tests</h3><div id="list"></div>
+  <p><label class="pill ghost" style="display:inline-block">Load test file (.json)<input id="file" type="file" accept=".json" hidden></label></p>
+</div>
+
+<div id="test" class="view" style="flex:1;flex-direction:column;min-height:0">
+  <header>
+    <div class="hd-l"><b id="secname"></b><button class="link" id="dirbtn">Directions &#9662;</button></div>
+    <div><div id="timer"></div><button class="link" id="hidetimer">Hide</button> &nbsp; <button class="link" id="pausebtn">Pause</button></div>
+    <div class="tools">
+      <button class="tool" id="hlbtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20h6M14 4l6 6-8 8-6-6z"/></svg>Highlights &amp; Notes</button>
+      <button class="tool mathonly" id="calcbtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M12 12h2M8 16h2M12 16h2"/></svg>Calculator</button>
+      <button class="tool mathonly" id="refbtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h14v16H5zM9 8h6M9 12h6M9 16h4"/></svg>Reference</button>
+    </div>
+  </header>
+  <main id="main"></main>
+  <footer>
+    <b id="stu">Student</b>
+    <button class="pill" id="navbtn"></button>
+    <div><button class="pill" id="back">Back</button> <button class="pill" id="next">Next</button></div>
+  </footer>
+</div>
+
+<div id="pause"><h1>Paused</h1><p class="muted">The timer is stopped and the question is hidden.</p><button class="pill" id="resume">Resume</button></div>
+<div id="bar"></div>
+<div id="calc"><div class="bar"><span>Calculator</span><span><button class="link" style="color:#fff" onclick="calc.style.display='none'">Close</button></span></div><iframe id="calcf" src="about:blank"></iframe></div>
+<div class="modal-bg" id="mbg"><div class="modal" id="modal"></div></div>
+
+<script>
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+let S=null,timerId=null;
+const show=id=>{document.querySelectorAll('.view').forEach(v=>v.style.display='none');$(id).style.display=id==='#test'?'flex':'block'};
+const K=()=>S.mi+'-'+S.qi;
+const mod=()=>S.test.modules[S.mi], Q=()=>mod().questions[S.qi];
+const isMath=()=>mod().section==='math';
+const save=()=>{const {answers,flags,elim,hl,mi,qi,left,phase,notesOpen}=S;localStorage.setItem('bb:'+S.test.id,JSON.stringify({answers,flags,elim,hl,mi,qi,left,phase,notesOpen}))};
+
+/* ---------- home ---------- */
+let CAT=null;
+async function home(){
+  show('#home');
+  $('#home').innerHTML=`<h1>Bluebook Practice</h1><p class="muted">Practice tests built from your PDFs. Progress, highlights and notes are saved in this browser.</p>
+  <div style="display:flex;gap:8px;margin:16px 0"><button class="pill" id="tabp">By test paper</button><button class="pill ghost" id="tabc">By category</button></div>
+  <div id="list"></div><p><label class="pill ghost" style="display:inline-block">Load test file (.json)<input id="file" type="file" accept=".json" hidden></label></p>`;
+  $('#file').onchange=e=>{const f=e.target.files[0];if(f)f.text().then(t=>start(JSON.parse(t)))};
+  $('#tabp').onclick=()=>{$('#tabp').className='pill';$('#tabc').className='pill ghost';papers()};
+  $('#tabc').onclick=()=>{$('#tabc').className='pill';$('#tabp').className='pill ghost';cats()};
+  papers();
+}
+async function papers(){
+  const list=$('#list');let idx=[];
+  try{idx=await (await fetch('tests/index.json')).json()}catch(e){}
+  if(!idx.length){list.innerHTML='<p class="muted">No tests found. Run ./start.sh to serve the tests/ folder, or load a .json file below.</p>';return}
+  list.innerHTML='';
+  const groups={};idx.filter(t=>t.kind!=='bank-only').forEach(t=>(groups[t.group||'Tests']=groups[t.group||'Tests']||[]).push(t));
+  for(const [g,ts] of Object.entries(groups)){
+    list.insertAdjacentHTML('beforeend',`<h3 style="margin:22px 0 4px">${esc(g)}</h3>`);
+    for(const t of ts){
+      const d=document.createElement('div');d.className='card';
+      d.innerHTML=`<div><b>${esc(t.title)}</b><div class="muted">${t.questions||'?'} questions${t.hasKey===false?' &middot; no answer key':''}</div></div>`;
+      const b=document.createElement('button');b.className='pill';b.textContent='Start';
+      b.onclick=async()=>start(await (await fetch('tests/'+t.file)).json());
+      d.append(b);list.append(d);
+    }
+  }
+}
+async function cats(){
+  const list=$('#list');
+  if(!CAT){try{CAT=await (await fetch('tests/bank.json')).json()}catch(e){}}
+  if(!CAT){list.innerHTML='<p class="muted">Category bank not built yet.</p>';return}
+  const tree={};
+  CAT.forEach((q,i)=>{const sec=q.section==='math'?'Math':'Reading and Writing';((tree[sec]=tree[sec]||{})[q.cat]=tree[sec][q.cat]||{})[q.sub]=(tree[sec][q.cat][q.sub]||[]);tree[sec][q.cat][q.sub].push(i)});
+  list.innerHTML='';
+  for(const [sec,cs] of Object.entries(tree)){
+    list.insertAdjacentHTML('beforeend',`<h2 style="margin:26px 0 4px">${sec}</h2>`);
+    for(const [c,subs] of Object.entries(cs)){
+      const all=Object.values(subs).flat();
+      list.insertAdjacentHTML('beforeend',`<div class="card" style="background:#f6f8fa"><div><b>${esc(c)}</b><div class="muted">${all.length} questions</div></div></div>`);
+      list.lastChild.append(catBtn(`${c}`,all,sec));
+      for(const [sub,ids] of Object.entries(subs)){
+        const d=document.createElement('div');d.className='card';d.style.marginLeft='28px';
+        d.innerHTML=`<div>${esc(sub)}<div class="muted">${ids.length} questions</div></div>`;
+        d.append(catBtn(sub,ids,sec));list.append(d);
+      }
+    }
+  }
+}
+function catBtn(name,ids,sec){
+  const w=document.createElement('span');w.style.cssText='display:flex;gap:8px;align-items:center';
+  w.innerHTML=`<select style="padding:6px">${[10,20,30,50].filter(n=>n<ids.length).concat([ids.length]).map(n=>`<option value="${n}">${n===ids.length?'All '+n:n}</option>`).join('')}</select>`;
+  const b=document.createElement('button');b.className='pill';b.textContent='Practice';
+  b.onclick=()=>{const n=+w.firstChild.value;const pick=ids.slice().sort(()=>Math.random()-.5).slice(0,n).map(i=>CAT[i]);
+    start({id:'cat-'+name+'-'+Date.now(),title:name+' practice',modules:[{name:name,section:sec==='Math'?'math':'rw',minutes:Math.ceil(n*1.3),questions:pick}]},true)};
+  w.append(b);return w;
+}
+
+function start(test,fresh){
+  test.id=test.id||test.title;
+  S={test,mi:0,qi:0,answers:{},flags:{},elim:{},hl:{},left:test.modules.map(m=>m.minutes*60),phase:'q',abc:false};
+  const sv=localStorage.getItem('bb:'+test.id);
+  if(!fresh&&sv&&confirm('Resume your saved progress on "'+test.title+'"?\n(Cancel starts over)'))Object.assign(S,JSON.parse(sv));
+  show('#test');render();
+  clearInterval(timerId);timerId=setInterval(tick,1000);
+}
+function tick(){
+  if(!S||S.phase!=='q'||S.paused)return;
+  S.left[S.mi]--;paintTimer();
+  if(S.left[S.mi]<=0){S.left[S.mi]=0;alert('Time is up for this module.');endModule()}
+  if(S.left[S.mi]%10===0)save();
+}
+function paintTimer(){const t=Math.max(0,S.left[S.mi]);$('#timer').textContent=String(Math.floor(t/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0')}
+const setPause=v=>{S.paused=v;$('#pause').style.display=v?'flex':'none'};
+$('#pausebtn').onclick=()=>setPause(true);$('#resume').onclick=()=>setPause(false);
+$('#hidetimer').onclick=e=>{const t=$('#timer');const h=t.style.visibility==='hidden';t.style.visibility=h?'visible':'hidden';e.target.textContent=h?'Hide':'Show'};
+
+/* ---------- question view ---------- */
+function render(){
+  if(S.phase==='review')return renderReview();
+  const q=Q(),m=mod(),k=K();
+  $('#secname').textContent=`Section ${m.section==='math'?2:1}: ${m.name}`;
+  document.querySelectorAll('.mathonly').forEach(e=>e.style.display=isMath()?'flex':'none');
+  paintTimer();
+  const main=$('#main');main.className=(S.abc?'abcmode ':'')+(S.notesOpen?'hasnotes':'');
+  const flagged=S.flags[k];
+  const qbar=`<div class="qbar"><span class="qnum">${S.qi+1}</span>
+    <button class="flag ${flagged?'on':''}" id="flag">&#9873; Mark for Review</button><span class="sp"></span>
+    <button class="flag" id="ntog" title="Notes">&#9998;</button><button class="abc ${S.abc?'on':''}" id="abc" title="Cross out answer choices">ABC</button></div>`;
+  const prompt=`<div class="hz" data-z="p">${q.prompt||''}</div>${q.image?`<img src="${esc(q.image)}">`:''}${q.img?`<img src="tests/${esc(q.img)}" style="width:100%">`:''}`;
+  let choices='';
+  if(q.type==='spr'){
+    choices=`<div class="spr"><p style="font-family:sans-serif;font-size:14px">Enter your answer below.</p><input id="spr" value="${esc(S.answers[k]||'')}" autocomplete="off"></div>`;
+  }else{
+    const el=S.elim[k]||[];
+    choices=q.choices.map((c,i)=>`<div class="choice ${S.answers[k]===i?'sel':''} ${el.includes(i)?'out':''}" data-i="${i}">
+      <span class="ltr">${'ABCD'[i]}</span><span class="txt">${c}</span><button class="x" data-x="${i}" title="Cross out">&#10005;</button></div>`).join('');
+  }
+  if(q.passage){
+    main.innerHTML=`<div class="pane left"><div class="hz" data-z="s">${q.passage}</div></div><div class="divider" data-d="l"></div>${notesHTML()}<div class="pane">${qbar}${prompt}${choices}</div>`;
+  }else{
+    main.innerHTML=`<div class="pane left"><div class="qbar" style="margin-bottom:18px"><span class="qnum">${S.qi+1}</span></div>${prompt}</div><div class="divider" data-d="l"></div>${notesHTML()}<div class="pane">${qbar.replace('<span class="qnum">'+(S.qi+1)+'</span>','')}${choices}</div>`;
+  }
+  if(window.renderMathInElement)renderMathInElement(main,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false});
+  main.querySelectorAll('.hz').forEach(z=>applyHL(z,S.hl[k+z.dataset.z]||[]));
+  wireNotes();
+  // events
+  $('#flag').onclick=()=>{S.flags[k]=!S.flags[k];save();render()};
+  $('#ntog').onclick=()=>{S.notesOpen=!S.notesOpen;render()};
+  $('#abc').onclick=()=>{S.abc=!S.abc;render()};
+  main.querySelectorAll('.choice').forEach(c=>c.onclick=e=>{
+    if(e.target.closest('.x'))return;
+    S.answers[k]=+c.dataset.i;S.elim[k]=(S.elim[k]||[]).filter(x=>x!==+c.dataset.i);save();render()});
+  main.querySelectorAll('.x').forEach(x=>x.onclick=e=>{e.stopPropagation();
+    const i=+x.dataset.x,a=S.elim[k]=S.elim[k]||[];a.includes(i)?a.splice(a.indexOf(i),1):a.push(i);
+    if(S.answers[k]===i)delete S.answers[k];save();render()});
+  if($('#spr'))$('#spr').oninput=e=>{S.answers[k]=e.target.value;save()};
+  $('#navbtn').textContent=`Question ${S.qi+1} of ${m.questions.length} ▴`;
+  $('#back').style.visibility=S.qi?'visible':'hidden';
+  $('#next').textContent=S.qi===m.questions.length-1?'Review':'Next';
+  $('#stu').textContent=S.test.student||'Student';
+}
+$('#back').onclick=()=>{if(S.phase==='review'){S.phase='q';S.qi=mod().questions.length-1}else S.qi--;save();render()};
+$('#next').onclick=()=>{
+  if(S.phase==='review')return confirmSubmit();
+  if(S.qi<mod().questions.length-1){S.qi++;save();render()}else{S.phase='review';save();render()}};
+
+/* ---------- navigator / review ---------- */
+function gridHTML(){
+  return '<div class="grid">'+mod().questions.map((q,i)=>{const k=S.mi+'-'+i;
+    return `<button class="g ${S.answers[k]!==undefined&&S.answers[k]!==''?'ans':''} ${S.flags[k]?'fl':''} ${i===S.qi&&S.phase==='q'?'cur':''}" data-go="${i}">${i+1}</button>`}).join('')+'</div>';
+}
+function openModal(html){$('#modal').innerHTML=html;$('#mbg').style.display='grid'}
+const closeModal=()=>{$('#mbg').style.display='none'};
+$('#mbg').onclick=e=>{if(e.target.id==='mbg')closeModal()};
+function wireGrid(root){root.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{S.qi=+b.dataset.go;S.phase='q';closeModal();save();render()})}
+$('#navbtn').onclick=()=>{
+  if(S.phase==='review')return;
+  openModal(`<h2>${esc(mod().name)}</h2><div class="muted">Dashed = unanswered &middot; solid = answered &middot; flag = marked for review</div>${gridHTML()}<button class="pill ghost" id="gor">Go to review page</button>`);
+  wireGrid($('#modal'));$('#gor').onclick=()=>{closeModal();S.phase='review';render()};
+};
+function renderReview(){
+  const m=mod(),un=m.questions.filter((q,i)=>S.answers[S.mi+'-'+i]===undefined||S.answers[S.mi+'-'+i]==='').length;
+  $('#main').className='single';
+  $('#main').innerHTML=`<div class="pane" style="text-align:center;font-family:sans-serif"><h2>Check your work</h2>
+    <p>${un?`You have <b>${un}</b> unanswered question${un>1?'s':''}.`:'You answered every question.'} Click a number to go back to it.</p>
+    <div style="max-width:560px;margin:auto">${gridHTML()}</div></div>`;
+  wireGrid($('#main'));
+  $('#navbtn').textContent='Review';$('#next').textContent=S.mi===S.test.modules.length-1?'Submit':'Next module';
+  $('#back').style.visibility='visible';
+}
+function confirmSubmit(){
+  if(confirm('Submit this module? You cannot come back to it.'))endModule();
+}
+function endModule(){
+  if(S.mi<S.test.modules.length-1){S.mi++;S.qi=0;S.phase='q';save();render()}
+  else{S.phase='done';save();clearInterval(timerId);results()}
+}
+
+/* ---------- results ---------- */
+const num=s=>{s=String(s).trim().replace(/,/g,'');if(/^-?\d+\s*\/\s*\d+$/.test(s)){const[a,b]=s.split('/');return a/b}return parseFloat(s)};
+function correct(q,a){
+  if(a===undefined||a==='')return false;
+  if(q.type==='spr'){const ans=[].concat(q.answer);return ans.some(x=>Math.abs(num(x)-num(a))<1e-6)}
+  return a===q.answer;
+}
+function results(){
+  const body=S.test.modules.map((m,mi)=>{
+    let c=0,keyed=0;
+    const rows=m.questions.map((q,qi)=>{const a=S.answers[mi+'-'+qi],nk=q.answer===null||q.answer===undefined||(Array.isArray(q.answer)&&!q.answer.length),ok=!nk&&correct(q,a);if(ok)c++;if(!nk)keyed++;
+      const show=v=>v===undefined||v===''?'&mdash;':(q.type==='spr'?esc(v):'ABCD'[v]);
+      const corr=nk?'&mdash;':(q.type==='spr'?[].concat(q.answer).join(' or '):'ABCD'[q.answer]);
+      return `<tr><td>${qi+1}</td><td class="${nk?'':ok?'ok':'bad'}">${nk?'No key':ok?'Correct':'Wrong'}</td><td>${show(a)}</td><td>${corr}</td><td>${q.explanation||''}</td></tr>`}).join('');
+    return `<h3>${esc(m.name)}: ${keyed?c+' / '+keyed+' scored':'no answer key'}</h3><table class="res"><tr><th>#</th><th></th><th>You</th><th>Answer</th><th>Explanation</th></tr>${rows}</table>`}).join('');
+  show('#home');
+  $('#home').innerHTML=`<h1>${esc(S.test.title)}: results</h1>${body}<p><button class="pill" onclick="location.reload()">Back to tests</button> <button class="pill ghost" onclick="localStorage.removeItem('bb:'+S.test.id);start(S.test)">Retake</button></p>`;
+  if(window.renderMathInElement)renderMathInElement($('#home'),{delimiters:[{left:'$',right:'$',display:false}],throwOnError:false});
+}
+
+/* ---------- highlights & notes ---------- */
+function applyHL(zone,list){
+  for(const h of list.slice().sort((a,b)=>a.s-b.s)){
+    const w=document.createTreeWalker(zone,NodeFilter.SHOW_TEXT);let pos=0,n,hit=[];
+    while(n=w.nextNode()){const L=n.nodeValue.length,a=Math.max(h.s,pos),b=Math.min(h.e,pos+L);
+      if(a<b&&!n.parentElement.closest('.katex'))hit.push([n,a-pos,b-pos]);pos+=L}
+    for(const[n,a,b]of hit){const r=document.createRange();r.setStart(n,a);r.setEnd(n,b);
+      const sp=document.createElement('span');sp.className='hl '+h.type;sp.dataset.id=h.id;if(typeof h.note==='string')sp.dataset.note=h.note;r.surroundContents(sp)}
+  }
+}
+const bar=$('#bar');
+function placeBar(rect){bar.style.display='block';bar.style.left=Math.min(innerWidth-300,Math.max(8,rect.left+scrollX))+'px';bar.style.top=(rect.bottom+scrollY+6)+'px'}
+function swatches(extra=''){return `<div class="row"><button class="sw" style="background:#ffe27a" data-t="y"></button><button class="sw" style="background:#a9d4ff" data-t="b"></button><button class="sw" style="background:#ffb8d9" data-t="p"></button><button class="sw u" data-t="u">U</button><button class="link" data-t="note">&#9998; Note</button>${extra}</div>`}
+document.addEventListener('mouseup',e=>{
+  if(bar.contains(e.target))return;
+  setTimeout(()=>{
+    const sel=getSelection();
+    const hit=e.target.closest&&e.target.closest('.hl');
+    if(sel.rangeCount&&!sel.isCollapsed){
+      const r=sel.getRangeAt(0),zone=(r.commonAncestorContainer.nodeType===3?r.commonAncestorContainer.parentElement:r.commonAncestorContainer).closest('.hz');
+      if(!zone){bar.style.display='none';return}
+      const pre=document.createRange();pre.selectNodeContents(zone);pre.setEnd(r.startContainer,r.startOffset);
+      const s=pre.toString().length,en=s+r.toString().length;
+      bar.innerHTML=swatches();placeBar(r.getBoundingClientRect());
+      wireBar({zone,s,e:en});
+    }else if(hit){
+      const zone=hit.closest('.hz'),list=S.hl[K()+zone.dataset.z]||[],h=list.find(x=>x.id===hit.dataset.id);
+      if(!h)return;
+      const rect=hit.getBoundingClientRect();
+      if(typeof h.note==='string'){openNotes(h.id);bar.innerHTML=swatches();placeBar(rect);return wireBar({zone,existing:h})}
+      bar.innerHTML=swatches('<button class="link" data-t="del" style="color:#b3261e">Remove</button>');placeBar(hit.getBoundingClientRect());
+      wireBar({zone,existing:h});
+    }else bar.style.display='none';
+  },0);
+});
+function wireBar(ctx){
+  bar.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{
+    const t=b.dataset.t,key=K()+ctx.zone.dataset.z;S.hl[key]=S.hl[key]||[];
+    if(t==='note'){
+      let h=ctx.existing;
+      if(!h){h={id:Math.random().toString(36).slice(2),s:ctx.s,e:ctx.e,type:S.lastColor||'y',q:ctx.zone.textContent.slice(ctx.s,ctx.e)};S.hl[key].push(h)}
+      h.q=h.q||ctx.zone.textContent.slice(h.s,h.e);
+      if(typeof h.note!=='string')h.note='';
+      S.notesOpen=true;S.focusNote=h.id;return commitHL();
+    }
+    if('ybp'.includes(t)&&t.length===1)S.lastColor=t;
+    if(t==='del'){S.hl[key]=S.hl[key].filter(x=>x!==ctx.existing)}
+    else if(ctx.existing)ctx.existing.type=t;
+    else S.hl[key].push({id:Math.random().toString(36).slice(2),s:ctx.s,e:ctx.e,type:t});
+    commitHL();
+  });
+}
+function commitHL(){bar.style.display='none';getSelection().removeAllRanges();save();render()}
+const allNotes=()=>['s','p'].flatMap(z=>(S.hl[K()+z]||[]).filter(h=>typeof h.note==='string').sort((a,b)=>a.s-b.s).map(h=>({h,z})));
+function notesHTML(){
+  if(!S.notesOpen)return'';
+  const cards=allNotes().map(({h,z})=>`<div class="ncard" data-id="${h.id}" data-z="${z}"><div class="nq ${h.type}"><span class="t">${esc(h.q||'')}</span><button data-del title="Delete note">&#128465;</button></div><textarea placeholder="Type your note">${esc(h.note)}</textarea></div>`).join('');
+  return `<div class="npanel"><div class="nhead"><button id="ncol" title="Collapse notes">&#10530;</button></div>${cards||'<p class="muted">Select text, then click the note icon to add a note.</p>'}</div><div class="divider" data-d="n"></div>`;
+}
+function wireNotes(){
+  $('#ncol')&&($('#ncol').onclick=()=>{S.notesOpen=false;render()});
+  document.querySelectorAll('.ncard').forEach(c=>{
+    const list=S.hl[K()+c.dataset.z],h=list.find(x=>x.id===c.dataset.id),ta=c.querySelector('textarea');
+    ta.oninput=()=>{h.note=ta.value;const sp=document.querySelector(`.hl[data-id="${h.id}"]`);if(sp)sp.dataset.note=ta.value;save()};
+    c.querySelector('[data-del]').onclick=e=>{e.stopPropagation();S.hl[K()+c.dataset.z]=list.filter(x=>x!==h);save();render()};
+    c.querySelector('.nq').onclick=()=>{document.querySelector(`.hl[data-id="${h.id}"]`)?.scrollIntoView({block:'center'});ta.focus()};
+  });
+  if(S.focusNote){const t=document.querySelector(`.ncard[data-id="${S.focusNote}"] textarea`);S.focusNote=null;t&&t.focus()}
+}
+function openNotes(id){S.notesOpen=true;S.focusNote=id;render();const c=document.querySelector(`.ncard[data-id="${id}"]`);if(c){c.classList.add('flash');setTimeout(()=>c.classList.remove('flash'),900)}}
+$('#hlbtn').onclick=()=>{S.notesOpen=!S.notesOpen;render()};
+
+/* ---------- misc tools ---------- */
+$('#dirbtn').onclick=()=>openModal(`<h2>Directions</h2><p>${isMath()?'The questions in this section address a number of math skills. Use of a calculator is permitted. Unless otherwise indicated, all variables and expressions represent real numbers, figures are drawn to scale, and the domain of a function is all real numbers for which it is defined. For multiple-choice questions, solve and choose the best answer. For student-produced response questions, enter your answer in the box.':'The questions in this section address a number of important reading and writing skills. Each question includes one or more passages, which may include a table or graph. Read each passage and question carefully, and then choose the best answer to the question based on the passage(s). All questions in this section are multiple-choice with four answer choices. Each question has a single best answer.'}</p>`);
+$('#calcbtn').onclick=()=>{const c=$('#calc');if(!$('#calcf').src.includes('desmos'))$('#calcf').src='https://www.desmos.com/calculator';c.style.display=c.style.display==='flex'?'none':'flex'};
+$('#refbtn').onclick=()=>openModal(`<h2>Reference</h2><div style="line-height:1.9">
+Circle: $A=\\pi r^2$, $C=2\\pi r$ &nbsp;|&nbsp; Rectangle: $A=\\ell w$ &nbsp;|&nbsp; Triangle: $A=\\tfrac12 bh$<br>
+Pythagorean theorem: $a^2+b^2=c^2$<br>
+Special right triangles: $30^\\circ$-$60^\\circ$-$90^\\circ$ sides $x,\\ x\\sqrt3,\\ 2x$; $45^\\circ$-$45^\\circ$-$90^\\circ$ sides $s,\\ s,\\ s\\sqrt2$<br>
+Rectangular solid: $V=\\ell wh$ &nbsp;|&nbsp; Cylinder: $V=\\pi r^2h$ &nbsp;|&nbsp; Sphere: $V=\\tfrac43\\pi r^3$<br>
+Cone: $V=\\tfrac13\\pi r^2h$ &nbsp;|&nbsp; Pyramid: $V=\\tfrac13\\ell wh$<br>
+The number of degrees of arc in a circle is 360. The number of radians of arc in a circle is $2\\pi$. The sum of the angles in a triangle is 180 degrees.</div>`);
+document.addEventListener('click',e=>{if(e.target.id==='refbtn'||e.target.closest('#refbtn'))setTimeout(()=>renderMathInElement($('#modal'),{delimiters:[{left:'$',right:'$',display:false}]}),0)});
+(()=>{const c=$('#calc'),h=c.firstElementChild;let dx,dy,on=0;
+ h.onmousedown=e=>{on=1;dx=e.clientX-c.offsetLeft;dy=e.clientY-c.offsetTop;$('#calcf').style.pointerEvents='none'};
+ addEventListener('mousemove',e=>{if(on){c.style.left=(e.clientX-dx)+'px';c.style.top=(e.clientY-dy)+'px';c.style.right='auto'}});
+ addEventListener('mouseup',()=>{on=0;$('#calcf').style.pointerEvents=''})})();
+addEventListener('keydown',e=>{if(!S||S.phase!=='q'||/INPUT|TEXTAREA/.test(e.target.tagName))return;
+  if(e.key==='ArrowRight')$('#next').click();if(e.key==='ArrowLeft'&&S.qi)$('#back').click()});
+
+let drag=null;
+document.addEventListener('mousedown',e=>{if(e.target.classList?.contains('divider')){drag=e.target.dataset.d;e.target.classList.add('drag');e.preventDefault();document.querySelectorAll('iframe').forEach(f=>f.style.pointerEvents='none')}});
+addEventListener('mousemove',e=>{if(!drag)return;const m=$('#main'),r=m.getBoundingClientRect();
+  if(drag==='l'){const w=Math.min(r.width-300,Math.max(200,e.clientX-r.left));m.style.setProperty('--lw',w+'px');try{localStorage.setItem('bb:lw',w)}catch(_){}}
+  else{const pl=document.querySelector('.npanel').getBoundingClientRect().left,w=Math.min(520,Math.max(160,e.clientX-pl));m.style.setProperty('--nw',w+'px');try{localStorage.setItem('bb:nw',w)}catch(_){}}});
+addEventListener('mouseup',()=>{if(drag){drag=null;document.querySelector('.divider.drag')?.classList.remove('drag');$('#calcf').style.pointerEvents=''}});
+try{for(const k of['lw','nw']){const w=localStorage.getItem('bb:'+k);if(w)$('#main').style.setProperty('--'+k,w+'px')}}catch(_){}
+home();
+</script>
+</body>
+</html>

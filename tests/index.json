@@ -1,0 +1,254 @@
+[
+ {
+  "title": "30 hardest inference questions",
+  "file": "30-hardest-inference-questions.json",
+  "group": "Question banks",
+  "questions": 30,
+  "hasKey": true
+ },
+ {
+  "title": "All December English questions",
+  "file": "all-december-english-questions.json",
+  "group": "Question banks",
+  "questions": 174,
+  "hasKey": true
+ },
+ {
+  "title": "All December Math questions",
+  "file": "all-december-math-questions.json",
+  "group": "Question banks",
+  "questions": 115,
+  "hasKey": true
+ },
+ {
+  "title": "All June 2026 EBRW questions",
+  "file": "all-june-2026-ebrw-questions.json",
+  "group": "Question banks",
+  "questions": 236,
+  "hasKey": true
+ },
+ {
+  "title": "All June 2026 Math questions",
+  "file": "all-june-2026-math-questions.json",
+  "group": "Question banks",
+  "questions": 159,
+  "hasKey": true
+ },
+ {
+  "title": "Hard math questions, part 1",
+  "file": "hard-math-questions-part-1.json",
+  "group": "Question banks",
+  "questions": 159,
+  "hasKey": true
+ },
+ {
+  "title": "Hardest math questions, part 2",
+  "file": "hardest-math-questions-part-2.json",
+  "group": "Question banks",
+  "questions": 68,
+  "hasKey": true
+ },
+ {
+  "title": "Hardest real grammar questions",
+  "file": "hardest-real-grammar-questions.json",
+  "group": "Question banks",
+  "questions": 146,
+  "hasKey": true
+ },
+ {
+  "title": "December 2024 recall, US",
+  "file": "december-2024-recall-us.json",
+  "group": "Real exam recalls",
+  "questions": 54,
+  "hasKey": false
+ },
+ {
+  "title": "December 2024 recall, version 2",
+  "file": "december-2024-recall-version-2.json",
+  "group": "Real exam recalls",
+  "questions": 53,
+  "hasKey": true
+ },
+ {
+  "title": "December 2024, US 1",
+  "file": "december-2024-us-1.json",
+  "group": "Real exam recalls",
+  "questions": 84,
+  "hasKey": false
+ },
+ {
+  "title": "December 2024, US 2",
+  "file": "december-2024-us-2.json",
+  "group": "Real exam recalls",
+  "questions": 93,
+  "hasKey": false
+ },
+ {
+  "title": "December 2024, international 1",
+  "file": "december-2024-international-1.json",
+  "group": "Real exam recalls",
+  "questions": 81,
+  "hasKey": false
+ },
+ {
+  "title": "December 2024, international 2",
+  "file": "december-2024-international-2.json",
+  "group": "Real exam recalls",
+  "questions": 77,
+  "hasKey": false
+ },
+ {
+  "title": "June 2025 recall, US version 1",
+  "file": "june-2025-recall-us-version-1.json",
+  "group": "Real exam recalls",
+  "questions": 95,
+  "hasKey": false
+ },
+ {
+  "title": "June 2025 recall, US version 2",
+  "file": "june-2025-recall-us-version-2.json",
+  "group": "Real exam recalls",
+  "questions": 86,
+  "hasKey": false
+ },
+ {
+  "title": "June 2025 recall, international version 2",
+  "file": "june-2025-recall-international-version-2.json",
+  "group": "Real exam recalls",
+  "questions": 97,
+  "hasKey": false
+ },
+ {
+  "title": "June 2025 recall, international version 3",
+  "file": "june-2025-recall-international-version-3.json",
+  "group": "Real exam recalls",
+  "questions": 49,
+  "hasKey": false
+ },
+ {
+  "title": "March 2025 recall, US version 1",
+  "file": "march-2025-recall-us-version-1.json",
+  "group": "Real exam recalls",
+  "questions": 44,
+  "hasKey": false
+ },
+ {
+  "title": "March 2025 recall, US version 2",
+  "file": "march-2025-recall-us-version-2.json",
+  "group": "Real exam recalls",
+  "questions": 44,
+  "hasKey": false
+ },
+ {
+  "title": "May 2025 verbal, US 4",
+  "file": "may-2025-verbal-us-4.json",
+  "group": "Real exam recalls",
+  "questions": 54,
+  "hasKey": false
+ },
+ {
+  "title": "May 2025 verbal, international 1",
+  "file": "may-2025-verbal-international-1.json",
+  "group": "Real exam recalls",
+  "questions": 48,
+  "hasKey": false
+ },
+ {
+  "title": "May 2025 verbal, international 2",
+  "file": "may-2025-verbal-international-2.json",
+  "group": "Real exam recalls",
+  "questions": 54,
+  "hasKey": false
+ },
+ {
+  "title": "May 2025 verbal, international 3",
+  "file": "may-2025-verbal-international-3.json",
+  "group": "Real exam recalls",
+  "questions": 27,
+  "hasKey": false
+ },
+ {
+  "title": "May 3 2025 recall, version 2",
+  "file": "may-3-2025-recall-version-2.json",
+  "group": "Real exam recalls",
+  "questions": 97,
+  "hasKey": false
+ },
+ {
+  "title": "November 2025 recall, version 1",
+  "file": "november-2025-recall-version-1.json",
+  "group": "Real exam recalls",
+  "questions": 147,
+  "hasKey": true
+ },
+ {
+  "title": "November 2025 recall, version 2",
+  "file": "november-2025-recall-version-2.json",
+  "group": "Real exam recalls",
+  "questions": 132,
+  "hasKey": true
+ },
+ {
+  "title": "November 2025 recall, version 3",
+  "file": "november-2025-recall-version-3.json",
+  "group": "Real exam recalls",
+  "questions": 120,
+  "hasKey": true
+ },
+ {
+  "title": "Oct SAT US 1",
+  "file": "oct-sat-us-1.json",
+  "group": "Real exam recalls",
+  "questions": 98,
+  "hasKey": false
+ },
+ {
+  "title": "Oct SAT US 2",
+  "file": "oct-sat-us-2.json",
+  "group": "Real exam recalls",
+  "questions": 98,
+  "hasKey": false
+ },
+ {
+  "title": "US A",
+  "file": "us-a.json",
+  "group": "Real exam recalls",
+  "questions": 98,
+  "hasKey": true
+ },
+ {
+  "title": "US B",
+  "file": "us-b.json",
+  "group": "Real exam recalls",
+  "questions": 98,
+  "hasKey": true
+ },
+ {
+  "title": "US C",
+  "file": "us-c.json",
+  "group": "Real exam recalls",
+  "questions": 98,
+  "hasKey": true
+ },
+ {
+  "title": "US D",
+  "file": "us-d.json",
+  "group": "Real exam recalls",
+  "questions": 98,
+  "hasKey": false
+ },
+ {
+  "title": "US E",
+  "file": "us-e.json",
+  "group": "Real exam recalls",
+  "questions": 98,
+  "hasKey": true
+ },
+ {
+  "title": "US F",
+  "file": "us-f.json",
+  "group": "Real exam recalls",
+  "questions": 98,
+  "hasKey": true
+ }
+]
