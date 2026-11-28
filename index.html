@@ -254,7 +254,7 @@ function render(){
   const prompt=`<div class="hz" data-z="p">${q.prompt||''}</div>${q.image?`<img src="${esc(q.image)}">`:''}${q.img?`<img src="tests/${esc(q.img)}" style="width:100%">`:''}`;
   let choices='';
   if(q.type==='spr'){
-    choices=`<div class="spr"><p style="font-family:sans-serif;font-size:14px">Enter your answer below.</p><input id="spr" value="${esc(S.answers[k]||'')}" autocomplete="off"></div>`;
+    choices=`<div class="spr"><p style="font-family:sans-serif;font-size:14px;line-height:1.5;margin:0 0 12px"><b>Student-produced response.</b> Type your answer in the box. Use a fraction (7/2) or decimal (3.5); up to 5 characters, 6 if negative. No symbols such as %, comma or $.</p><input id="spr" maxlength="6" placeholder="Answer" value="${esc(S.answers[k]||'')}" autocomplete="off" inputmode="decimal"><p style="font-family:sans-serif;font-size:14px;margin:14px 0 0">Answer Preview: <b id="sprprev" style="font-size:20px">${esc(S.answers[k]||'')}</b></p></div>`;
   }else{
     const el=S.elim[k]||[];
     choices=q.choices.map((c,i)=>`<div class="choice ${S.answers[k]===i?'sel':''} ${el.includes(i)?'out':''}" data-i="${i}">
@@ -281,7 +281,7 @@ function render(){
   main.querySelectorAll('.x').forEach(x=>x.onclick=e=>{e.stopPropagation();
     const i=+x.dataset.x,a=S.elim[k]=S.elim[k]||[];a.includes(i)?a.splice(a.indexOf(i),1):a.push(i);
     if(S.answers[k]===i)delete S.answers[k];save();render()});
-  if($('#spr'))$('#spr').oninput=e=>{S.answers[k]=e.target.value;save()};
+  if($('#spr'))$('#spr').oninput=e=>{S.answers[k]=e.target.value;$('#sprprev').textContent=e.target.value;save()};
   $('#navbtn').textContent=`Question ${S.qi+1} of ${m.questions.length} ▴`;
   $('#back').style.visibility=S.qi?'visible':'hidden';
   $('#next').textContent=S.qi===m.questions.length-1?'Review':'Next';
